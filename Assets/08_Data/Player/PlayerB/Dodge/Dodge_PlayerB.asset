@@ -1,0 +1,109 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4bfa694213f5b574bb0106ebfbc3b4e6, type: 3}
+  m_Name: Dodge_PlayerB
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBDodgeData
+  _frontStateName: Dodge_Front
+  _frontClip: {fileID: 7400000, guid: ac4bf310529c86b40bbb344fbdd1c6cc, type: 2}
+  _backStateName: Dodge_Back
+  _backClip: {fileID: 7400000, guid: fc85a6db58e3fac4b98f31a7c892262d, type: 2}
+  _backTurnAround: 0
+  _blendTime: 0.05
+  _duration: 0.5
+  _backDuration: 0.75
+  _distance: 4.8
+  _moveCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _airStateName: Dodge_Air
+  _airClip: {fileID: 7400000, guid: 99662c5873139e64aadbeca8a2b923ff, type: 2}
+  _airDuration: 0.45
+  _airDistance: 4.8
+  _recoveryStart: 0.65
+  _invincibleStart: 0
+  _invincibleEnd: 0.75
+  _maxChain: 2
+  _chainWindow: 0.8
+  _cooldown: 1.5
+  _perfect:
+    Enabled: 1
+    WorldSlowScale: 0.3
+    SlowPriority: 20
+    CounterWorldSlowScale: 0.1
+    WindowTime: 3
+    SlowDuration: 1.5
+    ResumeTime: 0.3
+    FlipStateName: 
+    FlipClip: {fileID: 7400000, guid: 405e1bb4b35eeba43a0b5e052c84e0f0, type: 2}
+    FlipClipStart: 0.32
+    FlipClipEnd: 1
+    FlipBlendTime: 0.05
+    FlipDuration: 0.45
+    FlipDistance: 7
+    FlipMoveCurve:
+      serializedVersion: 2
+      m_Curve:
+      - serializedVersion: 3
+        time: 0
+        value: 0
+        inSlope: 1.3
+        outSlope: 1.3
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      - serializedVersion: 3
+        time: 1
+        value: 1
+        inSlope: 0.6
+        outSlope: 0.6
+        tangentMode: 0
+        weightedMode: 0
+        inWeight: 0
+        outWeight: 0
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    FlipRecoveryStart: 0.9
+    RollBoost: 14
+    RollBoostTime: 0.15
+    MoveSpeedBoost: 1
+    EvadeFeel: {fileID: 11400000, guid: cdd5f85de696d1a40852c480e7bf79b1, type: 2}
+    SlowScreenProfile: {fileID: 11400000, guid: ce816b8805651e448a675baed674d2d9, type: 2}
+    GlowColor: {r: 1, g: 0.45, b: 0.1, a: 1}
+    GlowIntensity: 0
+    GlowRange: 2.5
+    FlashEffect: {fileID: 1028319793789016065, guid: 4c06afe178edd714398bf1c2875f9f93, type: 3}
+    FlashHeight: 1
+    FlashScale: 2.5
+    FlashLifetime: 1.5

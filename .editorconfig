@@ -1,0 +1,224 @@
+# Based on Microsoft C# coding style:
+# - https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/identifier-names
+# - https://learn.microsoft.com/en-us/dotnet/csharp/fundamentals/coding-style/coding-conventions
+#   ("Layout conventions" section excluded)
+
+root = true
+
+[*]
+end_of_line = lf
+
+[*.cs]
+# Unity creates C# scripts as UTF-8 with BOM.
+charset = utf-8-bom
+
+# =============================================================
+# Style guidelines
+# =============================================================
+# Four spaces for indentation, no tabs.
+indent_style = space
+indent_size = 4
+tab_width = 4
+
+# Allman braces: opening and closing braces on their own lines.
+csharp_new_line_before_open_brace = all
+csharp_new_line_before_else = true
+csharp_new_line_before_catch = true
+csharp_new_line_before_finally = true
+
+# Break long lines before binary operators.
+dotnet_style_operator_placement_when_wrapping = beginning_of_line
+
+# Rider: no blank lines required between field declarations.
+resharper_csharp_blank_lines_around_field = 0
+
+# =============================================================
+# Language guidelines
+# =============================================================
+# Language keywords instead of runtime type names (string, not System.String).
+dotnet_style_predefined_type_for_locals_parameters_members = true:warning
+dotnet_style_predefined_type_for_member_access = true:warning
+
+# var only when the type is apparent (new, cast, literal).
+# Explicit types elsewhere, including foreach loop variables.
+csharp_style_var_for_built_in_types = false:suggestion
+csharp_style_var_when_type_is_apparent = true:suggestion
+csharp_style_var_elsewhere = false:suggestion
+
+# new operator: concise forms and object initializers.
+csharp_style_implicit_object_creation_when_type_is_apparent = true:suggestion
+dotnet_style_object_initializer = true:suggestion
+dotnet_style_collection_initializer = true:suggestion
+
+# Delegates: concise syntax (method group instead of new Del(...) or a wrapper lambda).
+csharp_style_prefer_method_group_conversion = true:suggestion
+
+# using statement without braces.
+csharp_prefer_simple_using_statement = true:suggestion
+
+# using directives outside the namespace declaration.
+csharp_using_directive_placement = outside_namespace:warning
+
+# Block-scoped namespace declarations (Unity compiles with C# 9).
+csharp_style_namespace_declarations = block_scoped:suggestion
+
+# Prefer unqualified member access instead of explicit "this.".
+dotnet_style_qualification_for_field = false:suggestion
+dotnet_style_qualification_for_property = false:suggestion
+dotnet_style_qualification_for_method = false:suggestion
+dotnet_style_qualification_for_event = false:suggestion
+
+# Catch only exceptions that can be handled (requires .NET analyzers).
+dotnet_diagnostic.CA1031.severity = warning
+
+# Type parameter names start with T (requires .NET analyzers).
+dotnet_diagnostic.CA1715.severity = warning
+
+# =============================================================
+# Naming conventions
+# =============================================================
+dotnet_diagnostic.IDE1006.severity = warning
+
+# --- Symbols ---------------------------------------------------
+dotnet_naming_symbols.interfaces.applicable_kinds = interface
+dotnet_naming_symbols.interfaces.applicable_accessibilities = *
+
+dotnet_naming_symbols.type_parameters.applicable_kinds = type_parameter
+dotnet_naming_symbols.type_parameters.applicable_accessibilities = *
+
+dotnet_naming_symbols.types.applicable_kinds = namespace, class, struct, enum, delegate
+dotnet_naming_symbols.types.applicable_accessibilities = *
+
+dotnet_naming_symbols.constant_fields.applicable_kinds = field
+dotnet_naming_symbols.constant_fields.applicable_accessibilities = *
+dotnet_naming_symbols.constant_fields.required_modifiers = const
+dotnet_naming_symbols.constant_fields.resharper_applicable_kinds = constant_field
+
+dotnet_naming_symbols.nonpublic_constants.applicable_kinds = field
+dotnet_naming_symbols.nonpublic_constants.applicable_accessibilities = private, internal, private_protected
+dotnet_naming_symbols.nonpublic_constants.required_modifiers = const
+
+dotnet_naming_symbols.local_constants.applicable_kinds = local
+dotnet_naming_symbols.local_constants.applicable_accessibilities = local
+dotnet_naming_symbols.local_constants.required_modifiers = const
+dotnet_naming_symbols.local_constants.resharper_applicable_kinds = local_constant
+
+# Matches Rider's predefined "Static readonly fields (private)" rule exactly,
+# so Rider uses s_ instead of its default PascalCase.
+dotnet_naming_symbols.private_static_readonly_fields.applicable_kinds = field
+dotnet_naming_symbols.private_static_readonly_fields.applicable_accessibilities = private
+dotnet_naming_symbols.private_static_readonly_fields.required_modifiers = static, readonly
+
+# const fields count as static, so the field symbols below
+# list ReSharper kinds explicitly to keep constants out of them in Rider.
+dotnet_naming_symbols.private_internal_static_fields.applicable_kinds = field
+dotnet_naming_symbols.private_internal_static_fields.applicable_accessibilities = private, internal, private_protected
+dotnet_naming_symbols.private_internal_static_fields.required_modifiers = static
+dotnet_naming_symbols.private_internal_static_fields.resharper_applicable_kinds = field, readonly_field
+dotnet_naming_symbols.private_internal_static_fields.resharper_required_modifiers = static
+
+dotnet_naming_symbols.private_internal_fields.applicable_kinds = field
+dotnet_naming_symbols.private_internal_fields.applicable_accessibilities = private, internal, private_protected
+dotnet_naming_symbols.private_internal_fields.resharper_applicable_kinds = field, readonly_field
+dotnet_naming_symbols.private_internal_fields.resharper_required_modifiers = instance
+
+dotnet_naming_symbols.public_fields.applicable_kinds = field
+dotnet_naming_symbols.public_fields.applicable_accessibilities = public, protected, protected_internal
+dotnet_naming_symbols.public_fields.resharper_applicable_kinds = field, readonly_field
+
+# Rider only: fields with [SerializeField] (Unity plugin's predefined rule).
+dotnet_naming_symbols.unity_serialized_fields.applicable_kinds =
+dotnet_naming_symbols.unity_serialized_fields.applicable_accessibilities = private, internal, private_protected
+dotnet_naming_symbols.unity_serialized_fields.resharper_applicable_kinds = unity_serialised_field
+dotnet_naming_symbols.unity_serialized_fields.resharper_required_modifiers = instance
+
+dotnet_naming_symbols.members.applicable_kinds = property, event, method, local_function
+dotnet_naming_symbols.members.applicable_accessibilities = *
+
+dotnet_naming_symbols.parameters_and_locals.applicable_kinds = parameter, local
+dotnet_naming_symbols.parameters_and_locals.applicable_accessibilities = *
+
+# --- Styles ----------------------------------------------------
+dotnet_naming_style.pascal_case.capitalization = pascal_case
+
+dotnet_naming_style.camel_case.capitalization = camel_case
+
+dotnet_naming_style.begins_with_i.capitalization = pascal_case
+dotnet_naming_style.begins_with_i.required_prefix = I
+
+dotnet_naming_style.begins_with_t.capitalization = pascal_case
+dotnet_naming_style.begins_with_t.required_prefix = T
+
+dotnet_naming_style.underscore_camel_case.capitalization = camel_case
+dotnet_naming_style.underscore_camel_case.required_prefix = _
+
+dotnet_naming_style.s_camel_case.capitalization = camel_case
+dotnet_naming_style.s_camel_case.required_prefix = s_
+
+# --- Rules (most specific first) -------------------------------
+# Interfaces: IWorkerQueue
+dotnet_naming_rule.interfaces_begin_with_i.symbols = interfaces
+dotnet_naming_rule.interfaces_begin_with_i.style = begins_with_i
+dotnet_naming_rule.interfaces_begin_with_i.severity = warning
+
+# Type parameters: T, TSession
+dotnet_naming_rule.type_parameters_begin_with_t.symbols = type_parameters
+dotnet_naming_rule.type_parameters_begin_with_t.style = begins_with_t
+dotnet_naming_rule.type_parameters_begin_with_t.severity = warning
+
+# Constants of any accessibility: MaxCount
+dotnet_naming_rule.constant_fields_pascal_case.symbols = constant_fields
+dotnet_naming_rule.constant_fields_pascal_case.style = pascal_case
+dotnet_naming_rule.constant_fields_pascal_case.severity = warning
+
+dotnet_naming_rule.nonpublic_constants_pascal_case.symbols = nonpublic_constants
+dotnet_naming_rule.nonpublic_constants_pascal_case.style = pascal_case
+dotnet_naming_rule.nonpublic_constants_pascal_case.severity = warning
+
+dotnet_naming_rule.local_constants_pascal_case.symbols = local_constants
+dotnet_naming_rule.local_constants_pascal_case.style = pascal_case
+dotnet_naming_rule.local_constants_pascal_case.severity = warning
+
+# Private static readonly fields: s_defaultName
+dotnet_naming_rule.private_static_readonly_fields_s_camel_case.symbols = private_static_readonly_fields
+dotnet_naming_rule.private_static_readonly_fields_s_camel_case.style = s_camel_case
+dotnet_naming_rule.private_static_readonly_fields_s_camel_case.severity = warning
+dotnet_naming_rule.private_static_readonly_fields_s_camel_case.import_to_resharper = as_predefined
+
+# Private/internal static fields: s_workerQueue
+dotnet_naming_rule.private_internal_static_fields_s_camel_case.symbols = private_internal_static_fields
+dotnet_naming_rule.private_internal_static_fields_s_camel_case.style = s_camel_case
+dotnet_naming_rule.private_internal_static_fields_s_camel_case.severity = warning
+
+# Private/internal instance fields: _workerQueue
+dotnet_naming_rule.private_internal_fields_underscore_camel_case.symbols = private_internal_fields
+dotnet_naming_rule.private_internal_fields_underscore_camel_case.style = underscore_camel_case
+dotnet_naming_rule.private_internal_fields_underscore_camel_case.severity = warning
+
+# [SerializeField] fields (Rider): _moveSpeed
+dotnet_naming_rule.unity_serialized_fields_underscore_camel_case.symbols = unity_serialized_fields
+dotnet_naming_rule.unity_serialized_fields_underscore_camel_case.style = underscore_camel_case
+dotnet_naming_rule.unity_serialized_fields_underscore_camel_case.severity = warning
+dotnet_naming_rule.unity_serialized_fields_underscore_camel_case.import_to_resharper = True
+dotnet_naming_rule.unity_serialized_fields_underscore_camel_case.resharper_description = Unity serialized field
+dotnet_naming_rule.unity_serialized_fields_underscore_camel_case.resharper_guid = 5f0fdb63-c892-4d2c-9324-15c80b22a7ef
+
+# Public/protected fields: IsValid
+dotnet_naming_rule.public_fields_pascal_case.symbols = public_fields
+dotnet_naming_rule.public_fields_pascal_case.style = pascal_case
+dotnet_naming_rule.public_fields_pascal_case.severity = warning
+
+# Namespaces, classes, records, structs, enums, delegates: DataService
+dotnet_naming_rule.types_pascal_case.symbols = types
+dotnet_naming_rule.types_pascal_case.style = pascal_case
+dotnet_naming_rule.types_pascal_case.severity = warning
+
+# Properties, events, methods, local functions: StartEventProcessing
+dotnet_naming_rule.members_pascal_case.symbols = members
+dotnet_naming_rule.members_pascal_case.style = pascal_case
+dotnet_naming_rule.members_pascal_case.severity = warning
+
+# Parameters and local variables: someNumber
+dotnet_naming_rule.parameters_and_locals_camel_case.symbols = parameters_and_locals
+dotnet_naming_rule.parameters_and_locals_camel_case.style = camel_case
+dotnet_naming_rule.parameters_and_locals_camel_case.severity = warning

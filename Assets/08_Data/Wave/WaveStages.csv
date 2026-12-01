@@ -1,0 +1,8 @@
+wave_stage_id,mode,initial_template,phase_template_two_thirds,phase_template_one_third,template_pool,duration,spawn_interval,repeat_count,wave_interval,augment_reward,wave_point,battle_type,gimmick_element,skill_unlock_floor,memo
+1,count,1,,,,0,0,0,0,TRUE,WavePoint1,일반전투,,1,총 3마리 / 1층 스킬 해금 / 증강 O
+2,count,2,,,,0,0,0,0,FALSE,WavePoint_Element1,속성기믹전투 + 일반전투,Fire,,총 4마리 / 불속성 기믹 / 증강 없음
+3,count,3,,,,0,0,0,0,FALSE,WavePoint_Element2,속성기믹전투 + 일반전투,Lightning,,총 4마리 / 전기속성 기믹 / 증강 없음
+4,count,4,8,9,,0,0,0,0,FALSE,WavePoint_Elite1,엘리트전투,,2,총 6마리 / 엘리트 1번 / 2층 스킬 해금
+5,count,5,,,,0,0,0,0,TRUE,WavePoint_Element3,속성기믹전투 + 일반전투,Lightning,,총 4마리 / 전기속성 기믹 / 증강 O
+6,count,6,9,8,,0,0,0,0,TRUE,WavePoint_Elite2,엘리트전투,,3,총 6마리 / 요청대로 엘리트 1번 / 3층 스킬 해금 + 증강O
+7,count,7,,,,0,0,0,0,FALSE,WavePoint_Boss,보스전투,,,총 1마리 / 보상 없음

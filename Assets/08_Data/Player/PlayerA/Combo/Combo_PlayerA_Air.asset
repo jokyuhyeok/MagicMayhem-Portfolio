@@ -1,0 +1,72 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1fa99aacaac4437989ebfd5644cf030, type: 3}
+  m_Name: Combo_PlayerA_Air
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAComboData
+  _steps:
+  - StateName: AirAttack1
+    EndNormalizedTime: 1
+    NextInputStart: 0.5
+    MoveCancelStart: 0.8
+    LoopStart: 1
+    CrossFade: 0.05
+    UseAddForce: 0
+    AddForceDirection: {x: 0, y: 1}
+    AddForceStrength: 8
+    AddForceCurveAngle: 0
+    AddForceOrbitTarget: 0
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0
+  - StateName: AirAttack2
+    EndNormalizedTime: 1
+    NextInputStart: 0.5
+    MoveCancelStart: 0.8
+    LoopStart: 1
+    CrossFade: 0.05
+    UseAddForce: 0
+    AddForceDirection: {x: 0, y: 1}
+    AddForceStrength: 8
+    AddForceCurveAngle: 0
+    AddForceOrbitTarget: 0
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0
+  - StateName: AirAttack3
+    EndNormalizedTime: 1
+    NextInputStart: 0.5
+    MoveCancelStart: 0.2
+    LoopStart: 1
+    CrossFade: 0.05
+    UseAddForce: 1
+    AddForceDirection: {x: 0, y: -1}
+    AddForceStrength: 20
+    AddForceCurveAngle: 0
+    AddForceOrbitTarget: 0
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0

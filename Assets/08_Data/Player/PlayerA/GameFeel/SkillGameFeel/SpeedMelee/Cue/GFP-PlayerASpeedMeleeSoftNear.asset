@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d169c84b127933647afb4a1f14c13829, type: 3}
+  m_Name: GFP-PlayerASpeedMeleeSoftNear
+  m_EditorClassIdentifier: Assembly-CSharp::GameFeelProfile
+  TimeDuration: 0.2
+  TimeScale: 0.3
+  TimeBlendOut: 0.15
+  TimePriority: 5
+  ShakeForce: 0.2
+  ShakeDirection: {x: 0, y: 1, z: 0}
+  ShakeDuration: 0.25
+  ShakeShape: 1
+  FovOffset: -3
+  FovInTime: 0.05
+  FovOutTime: 0.3
+  RepeatCount: 0
+  RepeatInterval: 0.14
+  RepeatShakeForce: 0.25
+  RepeatShakeDuration: 0.1
+  RepeatFov: 1.2
+  RepeatFovOutTime: 0.12
+  RepeatDecay: 0.5
+  Sound: {fileID: 0}
+  SoundVolume: 1
+  SoundPitchRandom: 0.05
+  Visual:
+    In: 0.02
+    FollowTime: 0
+    Hold: 0.04
+    Out: 0.25
+    PostVolume: {fileID: 0}
+    PostPriority: 100
+    PostWeight: 1
+    FogDensity: 0
+    ShaderPulses:
+    - Property: _FeelFlashDark
+      Peak: 0.15
+    ScreenCenter: 0
+    Vfx: []
+    MaterialPulses: []

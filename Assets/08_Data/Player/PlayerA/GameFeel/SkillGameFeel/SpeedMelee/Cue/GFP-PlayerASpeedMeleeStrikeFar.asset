@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d169c84b127933647afb4a1f14c13829, type: 3}
+  m_Name: GFP-PlayerASpeedMeleeStrikeFar
+  m_EditorClassIdentifier: Assembly-CSharp::GameFeelProfile
+  TimeDuration: 0.14
+  TimeScale: 0
+  TimeBlendOut: 0.02
+  TimePriority: 50
+  ShakeForce: 1.3
+  ShakeDirection: {x: 0, y: 1, z: 0}
+  ShakeDuration: 0.22
+  ShakeShape: 2
+  FovOffset: -7
+  FovInTime: 0.03
+  FovOutTime: 0.35
+  CancelFovOnPlay: 1

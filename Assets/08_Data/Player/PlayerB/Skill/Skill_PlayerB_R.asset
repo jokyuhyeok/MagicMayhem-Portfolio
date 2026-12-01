@@ -1,0 +1,171 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ad4d21e6c51d1b4cb7fcdc02233754a, type: 3}
+  m_Name: Skill_PlayerB_R
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBSkillData
+  _pieces:
+  - StateName: Skill1_Sheathe
+    Clip: {fileID: 7400000, guid: 87317e9a5fbdb1d43ac360ad9c4372f2, type: 2}
+    ClipStart: 0
+    ClipEnd: 0.25
+    BlendTime: 0.1
+    Speed: 1
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0
+    HoldSpeed: 0.1
+    Movement: 0
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 1.8
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks: []
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves: []
+    Sounds: []
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  _cooldown: 20
+  _maxCharges: 1
+  _comboSizes: 
+  _comboInterval: 0.8
+  _noTargetUsesAllCharges: 0
+  _superArmor: 1
+  _canDodgeCancel: 0
+  _enhanceLeft:
+    CooldownScale: 1
+    DamageScale: 1
+    ExplosionElementAmount: -1
+    EnhancedSkill: {fileID: 0}
+  _enhanceRight:
+    CooldownScale: 1
+    DamageScale: 1
+    ExplosionElementAmount: -1
+    EnhancedSkill: {fileID: 0}
+  _targetRange: 15
+  _recentTargetTime: 5
+  _noTargetDistance: 6
+  _timeResumeTime: 0.3
+  _useExplosion: 0
+  _explosionPiece: 5
+  _explosionTime: 0.5
+  _explosionRadius: 3
+  _explosionDamage: 30
+  _explosionElementAmount: 15
+  _explosionWallMask:
+    serializedVersion: 2
+    m_Bits: 503
+  _explosionFeel: {fileID: 0}
+  _explosionEffect:
+    Prefab: {fileID: 0}
+    Height: 0
+    Yaw: 0
+    Tilt: 0
+    Scale: 1
+    SkipTime: 0
+    PlaySpeed: 1
+    Lifetime: 1.5
+  _useExplosionShot: 1
+  _explosionCameraShot:
+    Mode: 1
+    BlendTime: 0.35
+    BlendWhenContinuing: 0
+    ResetAngleWhenContinuing: 0
+    FovStart: 60
+    FovEnd: 48
+    FovTime: 3
+    Distance: 9
+    PivotHeight: 1.6
+    CameraHeight: 3.5
+    SideOffset: 0.45
+    LookBias: 0.25
+    VerticalFollow: 0.5
+    Angle: -60
+    AngleSpeed: 12
+    FollowTarget: 0
+    TurnSmoothTime: 0
+    UseMotion: 0
+    MotionTime: 1
+    FastStart: 0
+    LookBiasEnd: -1
+    VerticalFollowEnd: -1
+    DistanceEnd: 9
+    CameraHeightEnd: 3.5
+    LookHeightStart: 0
+    LookHeightEnd: 0
+    IgnoreObstacles: 0
+    ShakeStrength: 0
+    ShakeSpeed: 28
+    VerticalSmoothTime: 0
+  _useMirrorClones: 0
+  _mirrorCount: 2
+  _mirrorStartPiece: 3
+  _mirrorMergePiece: 5
+  _mirrorMergeTime: 0.15
+  _cutscene:
+    Use: 1
+    Video: {fileID: 32900000, guid: 1d200acb5aa5b64498db6c410aab76fb, type: 3}
+    PlaceholderTime: 2
+    EndTrim: 1.05
+    UseEndCamera: 1
+    EndTargetDistance: 5
+    EndCameraOffset: {x: 0, y: 0, z: -5}
+    EndLookOffset: {x: 0.2, y: 0.5, z: 9}
+    EndFov: 50
+    EndCameraHold: 1
+    FlashTime: 0.15
+    FlashColor: {r: 1, g: 1, b: 1, a: 1}
+    Range: 30
+    Angle: 40
+    Damage: 100
+    ElementAmount: 30
+    HitFeel: {fileID: 11400000, guid: efb759b9c4385e74b94c5d346bb1786e, type: 2}
+    HitEffect: {fileID: 2913261154399919770, guid: 08bd37a790254e54099adc7783aa040b, type: 3}
+    HitEffectScale: 1
+    HitEffectLifetime: 1.5
+    HitSound: "B E \uAC80\uAE30"

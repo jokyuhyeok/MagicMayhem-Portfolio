@@ -1,0 +1,99 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a184cfff5bad19e4cac2fb5f422d59ee, type: 3}
+  m_Name: Party_PlayerB
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBPartyData
+  _exit:
+    StateName: 
+    Clip: {fileID: -6734100514770778389, guid: afa00c89d908419c82668e2b8cff6443, type: 3}
+    BlendTime: 0.05
+    Duration: 0.78
+    Distance: 20
+    Height: 0
+    SideOffset: 1.2
+    LaunchEase: 1
+    MoveCancelStart: 1
+    StopDistance: 0
+    StartEffect: {fileID: 0}
+    StartEffectLifetime: 1
+    BackFromBody: 1
+    SideAngle: 40
+    BodyEffect: {fileID: 2401873387615142746, guid: 2cce57788b141454eba5e93e53cf571a, type: 3}
+    BodyEffectLifetime: 1
+  _parryExit:
+    StateName: 
+    Clip: {fileID: 0}
+    BlendTime: 0.05
+    Duration: 0.1
+    Distance: 0
+    Height: 0
+    SideOffset: 1.2
+    LaunchEase: 1
+    MoveCancelStart: 1
+    StopDistance: 0
+    StartEffect: {fileID: 0}
+    StartEffectLifetime: 1
+    BackFromBody: 0
+    SideAngle: 0
+    BodyEffect: {fileID: 0}
+    BodyEffectLifetime: 1
+  _entrance:
+    StateName: Skill1_Approach
+    Clip: {fileID: 7400000, guid: 99662c5873139e64aadbeca8a2b923ff, type: 2}
+    BlendTime: 0.05
+    Duration: 0.8
+    Distance: 8
+    Height: 0
+    SideOffset: 3
+    LaunchEase: 1
+    MoveCancelStart: 0.7
+    StopDistance: 0
+    StartEffect: {fileID: 0}
+    StartEffectLifetime: 1
+    BackFromBody: 0
+    SideAngle: 0
+    BodyEffect: {fileID: 2401873387615142746, guid: ce5c8c7d9690faf429627f476d0abd7f, type: 3}
+    BodyEffectLifetime: 1
+  _combatEntrance:
+    StateName: Skill1_Approach
+    Clip: {fileID: 7400000, guid: 99662c5873139e64aadbeca8a2b923ff, type: 2}
+    BlendTime: 0.05
+    Duration: 0.8
+    Distance: 8
+    Height: 0
+    SideOffset: 3
+    LaunchEase: 1
+    MoveCancelStart: 0.7
+    StopDistance: 0
+    StartEffect: {fileID: 0}
+    StartEffectLifetime: 1
+    BackFromBody: 0
+    SideAngle: 0
+    BodyEffect: {fileID: 2401873387615142746, guid: ce5c8c7d9690faf429627f476d0abd7f, type: 3}
+    BodyEffectLifetime: 1
+  _parryEntrance:
+    StateName: Skill1_Approach
+    Clip: {fileID: 7400000, guid: 99662c5873139e64aadbeca8a2b923ff, type: 2}
+    BlendTime: 0.05
+    Duration: 0.12
+    Distance: 4
+    Height: 0
+    SideOffset: 1.5
+    LaunchEase: 1
+    MoveCancelStart: 1
+    StopDistance: 1.8
+    StartEffect: {fileID: 0}
+    StartEffectLifetime: 1
+    BackFromBody: 0
+    SideAngle: 0
+    BodyEffect: {fileID: 2401873387615142746, guid: ce5c8c7d9690faf429627f476d0abd7f, type: 3}
+    BodyEffectLifetime: 1

@@ -1,0 +1,41 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 334c61c8ac729284a938873e8ef5686a, type: 3}
+  m_Name: RainBullet-CutScene-PullBackFar
+  m_EditorClassIdentifier: Assembly-CSharp::CameraShotEffect
+  _shot:
+    Mode: 0
+    BlendTime: 0
+    FovStart: 75
+    FovEnd: 70
+    FovTime: 0.85
+    Distance: 1
+    PivotHeight: 1
+    CameraHeight: 0.2
+    SideOffset: 0
+    LookBias: 0
+    VerticalFollow: 0
+    Angle: -30
+    AngleSpeed: 0
+    TurnSmoothTime: 0
+    UseMotion: 1
+    MotionTime: 0.85
+    FastStart: 0
+    LookBiasEnd: -1
+    VerticalFollowEnd: -1
+    DistanceEnd: 4.2
+    CameraHeightEnd: 0.2
+    LookHeightStart: 2.0599985
+    LookHeightEnd: 0
+    ShakeStrength: 0.15
+    ShakeSpeed: 28
+    VerticalSmoothTime: 0

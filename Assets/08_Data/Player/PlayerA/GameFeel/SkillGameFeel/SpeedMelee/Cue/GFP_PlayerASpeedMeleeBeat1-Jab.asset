@@ -1,0 +1,89 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d169c84b127933647afb4a1f14c13829, type: 3}
+  m_Name: GFP_PlayerASpeedMeleeBeat1-Jab
+  m_EditorClassIdentifier: Assembly-CSharp::GameFeelProfile
+  TimeDuration: 0.05
+  TimeScale: 0
+  TimeBlendOut: 0.03
+  TimePriority: 10
+  ShakeForce: 0.6
+  ShakeDirection: {x: 0, y: 1, z: 0}
+  ShakeDuration: 0.18
+  ShakeShape: 2
+  FovOffset: -3
+  FovInTime: 0.02
+  FovOutTime: 0.2
+  Sound: {fileID: 8300000, guid: 90e83a7c6a3f23949a4896cb3a7e03ad, type: 3}
+  SoundVolume: 0.8
+  SoundPitch: 0.9
+  SoundPitchRandom: 0.05
+  Visual:
+    In: 0.05
+    FollowTime: 1
+    Hold: 0.1
+    Out: 0.2
+    PostVolume: {fileID: 0}
+    PostPriority: 100
+    PostWeight: 1
+    FogDensity: 0
+    FogColor: {r: 0.22, g: 0.16, b: 0.32, a: 1}
+    ShaderPulses: []
+    ScreenCenter: 0
+    Vfx:
+    - Prefab: {fileID: 6237986571088685830, guid: ce00acd68c2f1654b827fd37735c7a8f, type: 3}
+      Reference: 1
+      Space: 0
+      Offset: {x: 0, y: 0, z: 0}
+      SnapToGround: 0
+      Lifetime: 1
+      StartAge: 0
+      PlaySpeed: 1
+      Orientation: 1
+      IncludePitch: 1
+      YawOffset: 0
+      GrowFrom: 0.5
+      GrowTo: 1.5
+      GrowTime: 0.15
+      FaceCamera: 0
+      KeepUpright: 0
+      CameraRoll: 0
+    - Prefab: {fileID: 6237986571088685830, guid: ce00acd68c2f1654b827fd37735c7a8f, type: 3}
+      Reference: 1
+      Space: 0
+      Offset: {x: 0, y: 0, z: 0}
+      SnapToGround: 0
+      Lifetime: 1.5
+      StartAge: 0
+      PlaySpeed: 1
+      Orientation: 1
+      IncludePitch: 1
+      YawOffset: 0
+      GrowFrom: 1
+      GrowTo: 1
+      GrowTime: 0
+      FaceCamera: 0
+      KeepUpright: 0
+      CameraRoll: 0
+    MaterialPulses: []
+  CancelVisualsOnPlay: 1
+  CancelBlendOut: 0.05
+  CancelTimeOnPlay: 0
+  CancelFovOnPlay: 0
+  RepeatCount: 0
+  RepeatInterval: 0.25
+  RepeatShakeForce: 0.4
+  RepeatShakeDuration: 0.12
+  RepeatFov: 0
+  RepeatFovOutTime: 0.12
+  RepeatDecay: 0.5
+  RepeatPlaySound: 0

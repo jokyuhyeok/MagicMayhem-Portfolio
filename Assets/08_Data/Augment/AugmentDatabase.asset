@@ -1,0 +1,115 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b3f53fa08b1745a449cba239d71599e0, type: 3}
+  m_Name: AugmentDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::AugmentDatabase
+  Augments:
+  - Available: 1
+    Id: max_health_01
+    DisplayName: "\uAC15\uCCA0 \uAC19\uC740 \uC2EC\uC7A5"
+    Stat: 5
+    Kind: 0
+    Silver: 20
+    Gold: 30
+    Prism: 45
+    DescriptionTemplate: "\uCD5C\uB300 \uCCB4\uB825\uC774 {value} \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: "\uCD5C\uB300\uCCB4\uB825 : {MaxHealth} -> {MaxHealth
+      + value}\\n"
+    Icon: {fileID: 21300000, guid: b790d98be30a9d1468f806cc2b52fcac, type: 3}
+  - Available: 1
+    Id: attack_power_01
+    DisplayName: "\uC608\uB9AC\uD55C \uC77C\uACA9"
+    Stat: 8
+    Kind: 1
+    Silver: 5
+    Gold: 10
+    Prism: 15
+    DescriptionTemplate: "\uC77C\uBC18\uACF5\uACA9\uC758 \uACF5\uACA9\uB825\uC774
+      {value}% \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: "\uC77C\uBC18\uACF5\uACA9 \uACF5\uACA9\uB825 : {AtkDamage}
+      -> {AtkDamage + value}"
+    Icon: {fileID: 21300000, guid: 771040566c5a666409dae46f3e7e4964, type: 3}
+  - Available: 1
+    Id: skill_damage_01
+    DisplayName: "\uBE44\uC804 \uC5F0\uB9C8"
+    Stat: 6
+    Kind: 1
+    Silver: 5
+    Gold: 10
+    Prism: 15
+    DescriptionTemplate: "\uC2A4\uD0AC \uB370\uBBF8\uC9C0\uAC00 {value}% \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: "\uC2A4\uD0AC \uB370\uBBF8\uC9C0 : {SkillDamage}
+      -> {SkillDamage + value}"
+    Icon: {fileID: 21300000, guid: 9556526ffd652474aab3adad9f9e035f, type: 3}
+  - Available: 1
+    Id: element_gain_01
+    DisplayName: "\uC18D\uC131 \uC99D\uD3ED"
+    Stat: 9
+    Kind: 1
+    Silver: 15
+    Gold: 25
+    Prism: 45
+    DescriptionTemplate: "\uC18D\uC131 \uB204\uC801\uCE58\uAC00 {value}% \n\uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: "\uC18D\uC131 \uB204\uC801\uCE58 : {ElementGain}
+      -> {ElementGain + value}"
+    Icon: {fileID: 21300000, guid: 8bf36b6bdb55a6f4d9b2d8dc4f56708f, type: 3}
+  - Available: 1
+    Id: random_augment_01
+    DisplayName: ???
+    Stat: 7
+    Kind: 0
+    Silver: 1
+    Gold: 1
+    Prism: 1
+    DescriptionTemplate: "\uBB34\uC791\uC704 \uC99D\uAC15 1\uAC1C\uB97C \uC989\uC2DC
+      \uD68D\uB4DD\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: "\uC804\uCCB4 \uC99D\uAC15 \uC911 1\uAC1C\uB97C \uD68D\uB4DD\uD569\uB2C8\uB2E4.
+      \uB4F1\uAE09\uC774 \uBC14\uB014 \uC218\uB3C4 \uC788\uC2B5\uB2C8\uB2E4."
+    Icon: {fileID: 21300000, guid: a3a5fb4767c1b4d48bfa9be1ced0cf49, type: 3}
+  - Available: 0
+    Id: heal_01
+    DisplayName: "\uC751\uAE09 \uCC98\uCE58 \uD0A4\uD2B8"
+    Stat: 0
+    Kind: 0
+    Silver: 20
+    Gold: 30
+    Prism: 45
+    DescriptionTemplate: "\uD604\uC7AC \uCCB4\uB825\uC744 {value} \uD68C\uBCF5\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: "\uD604\uC7AC\uCCB4\uB825 : {CurrentHealth} -> {min(CurrentHealth
+      + value, MaxHealth)}"
+    Icon: {fileID: 21300000, guid: 44b81f75f2f55ea4d9b0db994885cd32, type: 3}
+  - Available: 0
+    Id: attack_speed_01
+    DisplayName: "\uC18D\uC0AC"
+    Stat: 1
+    Kind: 1
+    Silver: 5
+    Gold: 10
+    Prism: 15
+    DescriptionTemplate: "\uACF5\uACA9 \uC18D\uB3C4\uAC00 {value}% \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: 
+    Icon: {fileID: -2108063346615870399, guid: 1ebe9928350a444419a7350014ea3459, type: 3}
+  - Available: 0
+    Id: move_speed_01
+    DisplayName: "\uAC00\uBCBC\uC6B4 \uBC1C\uAC78\uC74C"
+    Stat: 2
+    Kind: 1
+    Silver: 4
+    Gold: 7
+    Prism: 10
+    DescriptionTemplate: "\uC774\uB3D9 \uC18D\uB3C4\uAC00 {value}% \uC99D\uAC00\uD569\uB2C8\uB2E4."
+    ConfirmDescriptionTemplate: 
+    Icon: {fileID: 3170716941974383754, guid: 1ebe9928350a444419a7350014ea3459, type: 3}
+  GradeWeights:
+  - 60
+  - 30
+  - 10

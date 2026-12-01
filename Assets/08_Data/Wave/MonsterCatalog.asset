@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bcac360c81fff0c4aa7af693d11f3f14, type: 3}
+  m_Name: MonsterCatalog
+  m_EditorClassIdentifier: Assembly-CSharp::Spawn.Wave.MonsterCatalog
+  _entries:
+  - Type: 0
+    Id: 1
+    Prefab: {fileID: 3863827924824942327, guid: 16d6862367b06e84c8c529114c03ccb3, type: 3}
+    Prewarm: 10
+  - Type: 0
+    Id: 2
+    Prefab: {fileID: 3863827924824942327, guid: 6b5c16574288b9b499200c8b9ff9c9c8, type: 3}
+    Prewarm: 10
+  - Type: 0
+    Id: 3
+    Prefab: {fileID: 3863827924824942327, guid: 0ffd69ce096f4ee4abffad3ccac900cc, type: 3}
+    Prewarm: 10
+  - Type: 0
+    Id: 4
+    Prefab: {fileID: 3863827924824942327, guid: b8c0933da4828e0468bcf4abb09d58b7, type: 3}
+    Prewarm: 10
+  - Type: 1
+    Id: 1
+    Prefab: {fileID: 8130074447490424569, guid: b52563ecdaac99440b479c3814c5bb5e, type: 3}
+    Prewarm: 10
+  - Type: 1
+    Id: 2
+    Prefab: {fileID: 8130074447490424569, guid: 5f6dd8b270a1946449517944887154fd, type: 3}
+    Prewarm: 10
+  - Type: 1
+    Id: 3
+    Prefab: {fileID: 8130074447490424569, guid: ffd4dd084f86d944c80a98c880d962e7, type: 3}
+    Prewarm: 10
+  - Type: 1
+    Id: 4
+    Prefab: {fileID: 8130074447490424569, guid: 7aaa61849f229b0418845d685f5a670f, type: 3}
+    Prewarm: 10
+  - Type: 2
+    Id: 1
+    Prefab: {fileID: -6730034631323957975, guid: ff6c5511ebe469d4798d78d61f4b13dc, type: 3}
+    Prewarm: 2
+  - Type: 2
+    Id: 2
+    Prefab: {fileID: -6730034631323957975, guid: d06ded33f67ba634faab7f4c860d1c41, type: 3}
+    Prewarm: 2
+  - Type: 3
+    Id: 1
+    Prefab: {fileID: 4771119921002333154, guid: b7756c264a70c434f88f1c9f620c121c, type: 3}
+    Prewarm: 1

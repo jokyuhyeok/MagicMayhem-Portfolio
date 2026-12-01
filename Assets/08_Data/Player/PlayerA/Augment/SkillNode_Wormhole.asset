@@ -1,0 +1,35 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a978a7437f95aa345894ff122ec750cd, type: 3}
+  m_Name: SkillNode_Wormhole
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAAugmentData
+  _displayName: "\uACF5\uD5C8 \uC6DC\uD640"
+  _stepEffects:
+  - Skill: {fileID: 11400000, guid: 8351c0a83a8e53846a216a630e3ed3e2, type: 2}
+    StepIndices: 
+    StepIds:
+    - TooManyBulletSkill2
+    - TooManyBulletSkill5
+    - TooManyBulletSkill6NoSlow
+    Effect: {fileID: 11400000, guid: c10d051451bc06944b53ea3cff26d67e, type: 2}
+  - Skill: {fileID: 11400000, guid: d72e2aaf025fb3d4cb2b405f6236e3d4, type: 2}
+    StepIndices: 
+    StepIds:
+    - SnipingSkill3
+    - SnipingSkill5
+    Effect: {fileID: 11400000, guid: eab48160dd927d840b801e6e79293968, type: 2}
+  - Skill: {fileID: 11400000, guid: 9f5115db39b12604ebc0167a90ebe621, type: 2}
+    StepIndices: 
+    StepIds:
+    - BulletRainSkill4
+    Effect: {fileID: 11400000, guid: c10d051451bc06944b53ea3cff26d67e, type: 2}
+  _loopEntries: []

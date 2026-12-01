@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b5844fb1ee9067741b1d6fdf322d5e25, type: 3}
+  m_Name: SpeedMelee-CutsceneStart
+  m_EditorClassIdentifier: Assembly-CSharp::CutsceneVideoEffect
+  _clip: {fileID: 32900000, guid: de1c5a8d6d802414fbea67e2d5d6852d, type: 3}
+  _fadeSeconds: 0.15
+  _volume: 1
+  _pauseGame: 1
+  _pauseDelay: 0
+  _opacity: 1
+  _blackBackdrop: 1
+  _stopWhenSkillEnds: 0

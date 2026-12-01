@@ -1,0 +1,50 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0091f2ede22748e48bb54a105ca8f913, type: 3}
+  m_Name: Plunge_PlayerB
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBPlungeData
+  _inStateName: Plunge_In
+  _inClip: {fileID: 7400000, guid: 0ea11f19a08b41c4084655da0d7385b2, type: 2}
+  _loopStateName: Plunge_Loop
+  _outStateName: Plunge_Out
+  _outClip: {fileID: 7400000, guid: e23c9f01e56a9fd4bb150b067ca6486b, type: 2}
+  _blendTime: 0.05
+  _attackClip: {fileID: 7400000, guid: c8d4357e4ce400f4b9fd36c05b683a39, type: 2}
+  _slashStart: 0.12
+  _slashEnd: 0.2
+  _outEnd: 0.6
+  _passThrough: 1
+  _passDistance: 2
+  _inDuration: 0.1
+  _outPortion: 0.3
+  _recoveryStart: 0.5
+  _searchRange: 8
+  _stopDistance: 1.2
+  _forwardOffset: 6.5
+  _maxHorizontal: 8
+  _accelerateDive: 1
+  _maxDiveTime: 0.2
+  _minDiveSpeed: 25
+  _impactRadius: 2.5
+  _impactDamage: 20
+  _impactElementAmount: 10
+  _impactWallMask:
+    serializedVersion: 2
+    m_Bits: 247
+  _impactFeel: {fileID: 0}
+  _impactEffect: {fileID: 0}
+  _impactEffectLifetime: 2
+  _bodyEffect: {fileID: 2401873387615142746, guid: 2cce57788b141454eba5e93e53cf571a, type: 3}
+  _bodyEffectLifetime: 1
+  _hitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+  _hitEffectScale: 1
+  _hitEffectLifetime: 1.5

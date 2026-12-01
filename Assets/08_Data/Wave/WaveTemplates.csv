@@ -1,0 +1,20 @@
+template_id,monster_type,monster_id,count,memo
+1,melee,1,1,불속성 근접1 / Stage 1 · Template 1 / 총 3마리
+1,ranged,2,2,전기속성 원거리1
+2,melee,2,2,전기속성 근접1 / Stage 2 · Template 2 / 총 4마리
+2,ranged,2,2,전기속성 원거리1
+3,melee,1,2,불속성 근접1 / Stage 3 · Template 3 / 총 4마리
+3,ranged,1,2,불속성 원거리1
+4,elite,1,1,엘리트1 / Stage 4 · Template 4 / 총 6마리
+4,melee,1,2,불속성 근접1
+4,ranged,2,3,전기속성 원거리1
+5,melee,1,2,불속성 근접1 / Stage 5 · Template 5 / 총 4마리
+5,ranged,1,2,불속성 원거리1
+6,elite,1,1,엘리트1 / Stage 6 · Template 6 / 총 6마리
+6,melee,2,2,전기속성 근접1
+6,ranged,1,3,불속성 원거리1
+7,boss,1,1,보스1 / Stage 7 · Template 7 / 총 1마리
+8,melee,3,2,엘리트 추가 웨이브1 / 속성 근접
+8,ranged,3,2,속성 원거리
+9,melee,4,2,엘리트 추가 웨이브2 / 속성 근접
+9,ranged,4,2,속성 원거리

@@ -1,0 +1,218 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e8e35d7a7589264f954307b7cf2a302, type: 3}
+  m_Name: WaveDatabase
+  m_EditorClassIdentifier: Assembly-CSharp::Spawn.Wave.WaveDatabase
+  _stages:
+  - Label: Stage 1
+    Id: 1
+    Mode: 1
+    InitialTemplate: 1
+    PhaseTemplateTwoThirds: 0
+    PhaseTemplateOneThird: 0
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 2
+    Id: 2
+    Mode: 1
+    InitialTemplate: 2
+    PhaseTemplateTwoThirds: 0
+    PhaseTemplateOneThird: 0
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 3
+    Id: 3
+    Mode: 1
+    InitialTemplate: 3
+    PhaseTemplateTwoThirds: 0
+    PhaseTemplateOneThird: 0
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 4
+    Id: 4
+    Mode: 1
+    InitialTemplate: 4
+    PhaseTemplateTwoThirds: 8
+    PhaseTemplateOneThird: 9
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 5
+    Id: 5
+    Mode: 1
+    InitialTemplate: 5
+    PhaseTemplateTwoThirds: 0
+    PhaseTemplateOneThird: 0
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 6
+    Id: 6
+    Mode: 1
+    InitialTemplate: 6
+    PhaseTemplateTwoThirds: 9
+    PhaseTemplateOneThird: 8
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 7
+    Id: 7
+    Mode: 1
+    InitialTemplate: 7
+    PhaseTemplateTwoThirds: 0
+    PhaseTemplateOneThird: 0
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 8
+    Id: 8
+    Mode: 1
+    InitialTemplate: 3
+    PhaseTemplateTwoThirds: 0
+    PhaseTemplateOneThird: 0
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  - Label: Stage 9
+    Id: 9
+    Mode: 1
+    InitialTemplate: 2
+    PhaseTemplateTwoThirds: 0
+    PhaseTemplateOneThird: 0
+    Pool: 
+    Duration: 0
+    SpawnInterval: 0
+    RepeatCount: 0
+    WaveInterval: 0
+  _templates:
+  - Label: "Template 1 \xB7 3\uB9C8\uB9AC"
+    Id: 1
+    Monsters:
+    - Label: "Melee 1 \xD7 1"
+      Type: 0
+      MonsterId: 1
+      Count: 1
+    - Label: "Ranged 2 \xD7 2"
+      Type: 1
+      MonsterId: 2
+      Count: 2
+  - Label: "Template 2 \xB7 4\uB9C8\uB9AC"
+    Id: 2
+    Monsters:
+    - Label: "Melee 2 \xD7 2"
+      Type: 0
+      MonsterId: 3
+      Count: 2
+    - Label: "Ranged 2 \xD7 2"
+      Type: 1
+      MonsterId: 3
+      Count: 2
+  - Label: "Template 3 \xB7 4\uB9C8\uB9AC"
+    Id: 3
+    Monsters:
+    - Label: "Melee 1 \xD7 2"
+      Type: 0
+      MonsterId: 4
+      Count: 2
+    - Label: "Ranged 1 \xD7 2"
+      Type: 1
+      MonsterId: 4
+      Count: 2
+  - Label: "Template 4 \xB7 6\uB9C8\uB9AC"
+    Id: 4
+    Monsters:
+    - Label: "Elite 1 \xD7 1"
+      Type: 2
+      MonsterId: 1
+      Count: 1
+    - Label: "Melee 1 \xD7 2"
+      Type: 0
+      MonsterId: 1
+      Count: 2
+    - Label: "Ranged 2 \xD7 3"
+      Type: 1
+      MonsterId: 2
+      Count: 3
+  - Label: "Template 5 \xB7 4\uB9C8\uB9AC"
+    Id: 5
+    Monsters:
+    - Label: "Melee 1 \xD7 2"
+      Type: 0
+      MonsterId: 4
+      Count: 2
+    - Label: "Ranged 1 \xD7 2"
+      Type: 1
+      MonsterId: 4
+      Count: 2
+  - Label: "Template 6 \xB7 6\uB9C8\uB9AC"
+    Id: 6
+    Monsters:
+    - Label: "Elite 1 \xD7 1"
+      Type: 2
+      MonsterId: 2
+      Count: 1
+    - Label: "Melee 2 \xD7 2"
+      Type: 0
+      MonsterId: 2
+      Count: 2
+    - Label: "Ranged 1 \xD7 3"
+      Type: 1
+      MonsterId: 1
+      Count: 3
+  - Label: "Template 7 \xB7 1\uB9C8\uB9AC"
+    Id: 7
+    Monsters:
+    - Label: "Boss 1 \xD7 1"
+      Type: 3
+      MonsterId: 1
+      Count: 1
+  - Label: "\uC5D8\uB9AC\uD2B8 \uCD94\uAC00 \uC6E8\uC774\uBE0C1"
+    Id: 8
+    Monsters:
+    - Label: "\uC18D\uC131 \uADFC\uC811"
+      Type: 0
+      MonsterId: 3
+      Count: 2
+    - Label: "\uC18D\uC131 \uC6D0\uAC70\uB9AC"
+      Type: 1
+      MonsterId: 3
+      Count: 2
+  - Label: "\uC5D8\uB9AC\uD2B8 \uCD94\uAC00 \uC6E8\uC774\uBE0C2"
+    Id: 9
+    Monsters:
+    - Label: "\uC18D\uC131\uADFC\uC811"
+      Type: 0
+      MonsterId: 4
+      Count: 2
+    - Label: "\uC18D\uC131\uC6D0\uAC70\uB9AC"
+      Type: 1
+      MonsterId: 4
+      Count: 2

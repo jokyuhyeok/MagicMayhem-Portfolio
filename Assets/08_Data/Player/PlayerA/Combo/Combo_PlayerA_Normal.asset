@@ -1,0 +1,165 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c1fa99aacaac4437989ebfd5644cf030, type: 3}
+  m_Name: Combo_PlayerA_Normal
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerAComboData
+  _steps:
+  - StateName: Attack1
+    EndNormalizedTime: 0.9
+    NextInputStart: 0.36711246
+    MoveCancelStart: 0.36711246
+    LoopStart: 1
+    CrossFade: 0.12
+    UseAddForce: 0
+    AddForceDirection: {x: 1, y: 0.5}
+    AddForceStrength: 30
+    AddForceCurveAngle: 60
+    AddForceOrbitTarget: 1
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: aa68fd2a1c156f940b7dbf632a713b95, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0
+  - StateName: Attack2
+    EndNormalizedTime: 0.548
+    NextInputStart: 0.3270163
+    MoveCancelStart: 0.3270163
+    LoopStart: 1
+    CrossFade: 0.12
+    UseAddForce: 0
+    AddForceDirection: {x: -1, y: 0.5}
+    AddForceStrength: 30
+    AddForceCurveAngle: 60
+    AddForceOrbitTarget: 1
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: aa68fd2a1c156f940b7dbf632a713b95, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0
+  - StateName: Attack4
+    EndNormalizedTime: 0.9
+    NextInputStart: 0.33506003
+    MoveCancelStart: 0.33506003
+    LoopStart: 1
+    CrossFade: 0.12
+    UseAddForce: 0
+    AddForceDirection: {x: 0, y: -1}
+    AddForceStrength: 50
+    AddForceCurveAngle: 0
+    AddForceOrbitTarget: 0
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: aa68fd2a1c156f940b7dbf632a713b95, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0
+  - StateName: Attack5
+    EndNormalizedTime: 0.5
+    NextInputStart: 0.5113664
+    MoveCancelStart: 0.5113664
+    LoopStart: 1
+    CrossFade: 0.12
+    UseAddForce: 0
+    AddForceDirection: {x: 0, y: -1}
+    AddForceStrength: 40
+    AddForceCurveAngle: 0
+    AddForceOrbitTarget: 0
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: aa68fd2a1c156f940b7dbf632a713b95, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0
+  - StateName: Attack6
+    EndNormalizedTime: 0.548
+    NextInputStart: 0.3270163
+    MoveCancelStart: 0.3270163
+    LoopStart: 1
+    CrossFade: 0.12
+    UseAddForce: 0
+    AddForceDirection: {x: 0, y: 1}
+    AddForceStrength: 70
+    AddForceCurveAngle: 0
+    AddForceOrbitTarget: 0
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: aa68fd2a1c156f940b7dbf632a713b95, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0
+  - StateName: Attack7
+    EndNormalizedTime: 0.747
+    NextInputStart: 0.55028874
+    MoveCancelStart: 0.55028874
+    LoopStart: 0.55028874
+    CrossFade: 0.12
+    UseAddForce: 0
+    AddForceDirection: {x: 0, y: -1}
+    AddForceStrength: 90
+    AddForceCurveAngle: 0
+    AddForceOrbitTarget: 0
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: aa68fd2a1c156f940b7dbf632a713b95, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5e6588f3e442f114c88c82219f3ddb09, type: 2}
+      ShakeAlongAim: 0

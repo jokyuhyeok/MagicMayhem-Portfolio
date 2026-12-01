@@ -1,0 +1,203 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8404ff61b8c93eb499db414f307792c1, type: 3}
+  m_Name: SO_TooManyBulletSkillNoAction-V2
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerASkillData
+  _steps:
+  - Id: TooManyBulletSkill1
+    StateName: TooManyBulletSkill1
+    EndNormalizedTime: 0.4
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 2.16
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 94de9bbe163042129f065b942265521f, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.7
+      Profile: {fileID: 11400000, guid: d41cdea058604de9ac21d008a6e7b2a2, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 17440c542817898448c5b19465b1e70c, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 5d8e2a7c0b3f4916a2c7e94d1f6b8035, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.15
+      Effect: {fileID: 11400000, guid: 1443bc7631f10a9488c2d2bae935ad44, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: TooManyBulletSkill2
+    StateName: TooManyBulletSkill2
+    EndNormalizedTime: 0.4
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1.5
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: ca013811c78042bc93a262dab124256e, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 1
+      EventName: Burst
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5668415fc7f442df937117b23db1921f, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 1f95fc9e3fcc761469bd3677d6ed0387, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: c495322ac04d22e448b3f424f8a20821, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 1443bc7631f10a9488c2d2bae935ad44, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: TooManyBulletSkill5
+    StateName: TooManyBulletSkill5
+    EndNormalizedTime: 1
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1.5
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 8493bae6cd79418d8140a236b85d6c8f, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 1
+      EventName: Final
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 18755531868742a8835b1d9aa25ce2bf, type: 2}
+      ShakeAlongAim: 1
+    - UseImpact: 1
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 55dbdce1cf7d443194d783404bca3d99, type: 2}
+      ShakeAlongAim: 1
+    - UseImpact: 1
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 53d5ef5228864d3eb35462584edf5e5a, type: 2}
+      ShakeAlongAim: 1
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 1443bc7631f10a9488c2d2bae935ad44, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Final
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: f9e88da5c3fcb8540bdbcf5ee189ddcc, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Final
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 53a705504f7dd55418e881fe61d7d514, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: TooManyBulletSkill6NoSlow
+    StateName: TooManyBulletSkill6NoSlow
+    EndNormalizedTime: 0.9
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 2.16
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.3
+      Profile: {fileID: 11400000, guid: d052ff8709055c743b113f58e3f6ef7a, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: ae07abcac66238e4296f5c62dfea23aa, type: 2}
+    BulletPrefab: {fileID: 0}
+  _cooldown: 5
+  _noTargetDistance: 8
+  _loopStart: 1
+  _loopStartId: 
+  _loopEnd: 1
+  _loopEndId: 
+  _loopCount: 2
+  _loopSpeedFrom: 1
+  _loopSpeedTo: 1.5
+  _loopSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _loopFeelTo: 1.5
+  _landFeel: {fileID: 0}
+  _moodFeel: {fileID: 11400000, guid: 566fb7c433382d54faf93c5efa868c7e, type: 2}
+  _lockLookInput: 0
+  _darkenSky: 0
+  _blockPartySwitch: 0
+  _invincible: 1

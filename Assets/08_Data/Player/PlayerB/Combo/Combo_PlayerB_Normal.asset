@@ -1,0 +1,548 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcfb97c8fa665234faf3ea97631384b9, type: 3}
+  m_Name: Combo_PlayerB_Normal
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBComboData
+  _steps:
+  - Pieces:
+    - StateName: Attack1_C
+      Clip: {fileID: 7400000, guid: 92263ac77666fca488cf049c56642a8b, type: 2}
+      ClipStart: 0.1
+      ClipEnd: 0.5
+      BlendTime: 0.2
+      Speed: 1
+      SpeedCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 1.5060765
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.14999999
+          value: 1.8072919
+          inSlope: 3.413774
+          outSlope: 3.413774
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.29999998
+          value: 2.5302086
+          inSlope: 3.7615316
+          outSlope: 3.7615316
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.39999998
+          value: 2.7653043
+          inSlope: 2.3276887
+          outSlope: 2.3276887
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.5
+          value: 2.9957464
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.7
+          value: 2.9957464
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.775
+          value: 1.438968
+          inSlope: -7.871277
+          outSlope: -7.871277
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.925
+          value: 0.99620855
+          inSlope: -3.1977062
+          outSlope: -3.1977062
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 0.719484
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      HoldTime: 0
+      HoldSpeed: 0.4
+      Movement: 0
+      RootMotionScale: 0.309
+      RootMotionForwardOnly: 0
+      UseRootRotation: 0
+      HitWindows:
+      - Start: 0.26
+        End: 0.33
+        Damage: 10
+        ElementAmount: 5
+        HitFeel: {fileID: 11400000, guid: 70113e9dfbc2cb2499ac2ddc6eb9b9e9, type: 2}
+        HitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        HitEffectScale: 1
+        SwingSound: "B \uC77C\uBC18\uACF5\uACA9 \uAC00\uBCBC\uC6C0"
+        TargetFreeze: 0
+        SectorRange: 2.4
+        SectorAngle: 140
+        SectorYawOffset: 0
+        SectorHeight: 1.5
+      - Start: 0.4
+        End: 0.48
+        Damage: 12
+        ElementAmount: 5
+        HitFeel: {fileID: 11400000, guid: fd2712d77281b67408da328ee3688d8a, type: 2}
+        HitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        HitEffectScale: 0.5
+        SwingSound: "B \uC77C\uBC18\uACF5\uACA9 \uAC00\uBCBC\uC6C0"
+        TargetFreeze: 0
+        SectorRange: 2.4
+        SectorAngle: 140
+        SectorYawOffset: 0
+        SectorHeight: 1.5
+      HitShape: 2
+      PathRadius: 1.2
+      TimedFeels: []
+      Effects:
+      - At: 0.26
+        Prefab: {fileID: 7375629768036343608, guid: f47d4f5342688b7468bd38730e2757f6, type: 3}
+        OnGround: 0
+        AtSwordTip: 0
+        Offset: {x: 0, y: 0, z: 0.6}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: 1
+        Lifetime: 1.5
+      Facing: 0
+      TurnSpeed: 0
+      TurnRight: 0
+      Distance: 1.8
+      MinBackstep: 2
+      SideOffset: 1
+      DashBrakeTime: 0
+      DashBrakeAt: 0.45
+      OrbitDepth: 0
+      ReachAt: 1
+      MoveEase: 1
+      OrbitAngle: 360
+      Blinks: []
+      CameraShots: []
+      SlowCues: []
+      SheatheGrip: 0
+      UseHeight: 0
+      Height: 0
+      AreaHits: []
+      Waves: []
+      HoldEnemies: []
+      Path:
+        Enabled: 0
+        At: 0.3
+        Effects: []
+        FollowUpCount: 3
+        FirstDelay: 0.1
+        Interval: 0.12
+        Radius: 1.5
+        Damage: 5
+        ElementAmount: 2
+        HitFeel: {fileID: 0}
+      WaitForAttack: 0
+    NextInputStart: 0.47
+    RecoveryStart: 1
+  - Pieces:
+    - StateName: Attack2_B
+      Clip: {fileID: 7400000, guid: c104220f55fd65f4d9efb896a83f5801, type: 2}
+      ClipStart: 0.04
+      ClipEnd: 0.58
+      BlendTime: 0.2
+      Speed: 1
+      SpeedCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0.7748289
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.12962963
+          value: 0.99620855
+          inSlope: 4.7818
+          outSlope: 4.7818
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.1851852
+          value: 3.1746693
+          inSlope: 0.48585662
+          outSlope: 0.48585662
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.46296296
+          value: 3.2151573
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.5
+          value: 3.1061687
+          inSlope: -0.9859248
+          outSlope: -0.9859248
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.8333334
+          value: 2.85
+          inSlope: -2.7666233
+          outSlope: -2.7666233
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.8703704
+          value: 0.8259239
+          inSlope: -8.109071
+          outSlope: -8.109071
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 0.9444445
+          value: 0.60067195
+          inSlope: -2.606488
+          outSlope: -2.606488
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        - serializedVersion: 3
+          time: 1
+          value: 0.4880459
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 137
+          weightedMode: 0
+          inWeight: 0.33333334
+          outWeight: 0.33333334
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      HoldTime: 0
+      HoldSpeed: 0.4
+      Movement: 0
+      RootMotionScale: 0.6
+      RootMotionForwardOnly: 1
+      UseRootRotation: 0
+      HitWindows:
+      - Start: 0.12
+        End: 0.17
+        Damage: 8
+        ElementAmount: 3.3334
+        HitFeel: {fileID: 11400000, guid: 70113e9dfbc2cb2499ac2ddc6eb9b9e9, type: 2}
+        HitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        HitEffectScale: 1
+        SwingSound: "B \uC77C\uBC18\uACF5\uACA9 \uAC00\uBCBC\uC6C0"
+        TargetFreeze: 0
+        SectorRange: 2.4
+        SectorAngle: 140
+        SectorYawOffset: 0
+        SectorHeight: 1.5
+      - Start: 0.29
+        End: 0.34
+        Damage: 8
+        ElementAmount: 3.3334
+        HitFeel: {fileID: 11400000, guid: 70113e9dfbc2cb2499ac2ddc6eb9b9e9, type: 2}
+        HitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        HitEffectScale: 1
+        SwingSound: "B \uC77C\uBC18\uACF5\uACA9 \uAC00\uBCBC\uC6C0"
+        TargetFreeze: 0
+        SectorRange: 2.4
+        SectorAngle: 140
+        SectorYawOffset: 0
+        SectorHeight: 1.5
+      - Start: 0.49
+        End: 0.54
+        Damage: 12
+        ElementAmount: 3.3334
+        HitFeel: {fileID: 11400000, guid: fd2712d77281b67408da328ee3688d8a, type: 2}
+        HitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        HitEffectScale: 1
+        SwingSound: "B \uC77C\uBC18\uACF5\uACA9 \uAC00\uBCBC\uC6C0"
+        TargetFreeze: 0
+        SectorRange: 2.4
+        SectorAngle: 140
+        SectorYawOffset: 0
+        SectorHeight: 1.5
+      HitShape: 2
+      PathRadius: 1.2
+      TimedFeels: []
+      Effects:
+      - At: 0.12
+        Prefab: {fileID: 7375629768036343608, guid: f47d4f5342688b7468bd38730e2757f6, type: 3}
+        OnGround: 0
+        AtSwordTip: 0
+        Offset: {x: 0, y: 0, z: 0.6}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: 1
+        Lifetime: 1.5
+      - At: 0.29
+        Prefab: {fileID: 7375629768036343608, guid: f47d4f5342688b7468bd38730e2757f6, type: 3}
+        OnGround: 0
+        AtSwordTip: 0
+        Offset: {x: 0, y: 0, z: 0.6}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: 1
+        Lifetime: 1.5
+      - At: 0.49
+        Prefab: {fileID: 7375629768036343608, guid: f47d4f5342688b7468bd38730e2757f6, type: 3}
+        OnGround: 0
+        AtSwordTip: 0
+        Offset: {x: 0, y: 0, z: 0.6}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: 1
+        Lifetime: 1.5
+      Facing: 0
+      TurnSpeed: 0
+      TurnRight: 0
+      Distance: 1.8
+      MinBackstep: 2
+      SideOffset: 1
+      DashBrakeTime: 0
+      DashBrakeAt: 0.45
+      OrbitDepth: 0
+      ReachAt: 1
+      MoveEase: 1
+      OrbitAngle: 360
+      Blinks: []
+      CameraShots: []
+      SlowCues: []
+      SheatheGrip: 0
+      UseHeight: 0
+      Height: 0
+      AreaHits: []
+      Waves: []
+      HoldEnemies: []
+      Path:
+        Enabled: 0
+        At: 0.3
+        Effects: []
+        FollowUpCount: 3
+        FirstDelay: 0.1
+        Interval: 0.12
+        Radius: 1.5
+        Damage: 5
+        ElementAmount: 2
+        HitFeel: {fileID: 0}
+      WaitForAttack: 0
+    NextInputStart: 0.55
+    RecoveryStart: 1
+  - Pieces:
+    - StateName: Attack3
+      Clip: {fileID: 7400000, guid: 37d43aa8860e0194aadf0c44e6329fda, type: 2}
+      ClipStart: 0.13
+      ClipEnd: 0.63
+      BlendTime: 0.12
+      Speed: 1.3
+      SpeedCurve:
+        serializedVersion: 2
+        m_Curve: []
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+      HoldTime: 0
+      HoldSpeed: 0.1
+      Movement: 0
+      RootMotionScale: 0.27
+      RootMotionForwardOnly: 1
+      UseRootRotation: 0
+      HitWindows:
+      - Start: 0.165
+        End: 0.215
+        Damage: 12
+        ElementAmount: 5
+        HitFeel: {fileID: 11400000, guid: fd2712d77281b67408da328ee3688d8a, type: 2}
+        HitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        HitEffectScale: 1
+        SwingSound: "B \uC77C\uBC18\uACF5\uACA9 \uAC00\uBCBC\uC6C0"
+        TargetFreeze: 0
+        SectorRange: 2.4
+        SectorAngle: 140
+        SectorYawOffset: 0
+        SectorHeight: 1.5
+      - Start: 0.345
+        End: 0.395
+        Damage: 45
+        ElementAmount: 10
+        HitFeel: {fileID: 11400000, guid: 1640ff7877700e24a93f1ab09ef65bae, type: 2}
+        HitEffect: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        HitEffectScale: 1
+        SwingSound: "B \uC77C\uBC18\uACF5\uACA9 \uBB34\uAC70\uC6C0"
+        TargetFreeze: 0.15
+        SectorRange: 8
+        SectorAngle: 80
+        SectorYawOffset: 0
+        SectorHeight: 1.5
+      HitShape: 2
+      PathRadius: 1.2
+      TimedFeels: []
+      Effects:
+      - At: 0.185
+        Prefab: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+        OnGround: 0
+        AtSwordTip: 1
+        Offset: {x: 0, y: 0, z: 0}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: 1
+        Lifetime: 0.3
+      - At: 0.345
+        Prefab: {fileID: 6686212696919078982, guid: dd325ce605cbc7f4c8851c0562372801, type: 3}
+        OnGround: 1
+        AtSwordTip: 0
+        Offset: {x: 0, y: 0, z: 1}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: 0.8
+        Lifetime: 0.5
+      - At: 0.345
+        Prefab: {fileID: 6192011617399927222, guid: 33f3814a508a12f4fbd2d71b13691adc, type: 3}
+        OnGround: 1
+        AtSwordTip: 0
+        Offset: {x: 0, y: 0.05, z: 0}
+        Rotation: {x: 0, y: 0, z: 0}
+        Scale: 1
+        Lifetime: 2
+      Facing: 0
+      TurnSpeed: 0
+      TurnRight: 0
+      Distance: 1.8
+      MinBackstep: 2
+      SideOffset: 1
+      DashBrakeTime: 0
+      DashBrakeAt: 0.45
+      OrbitDepth: 0
+      ReachAt: 0.11904758
+      MoveEase: 1
+      OrbitAngle: 360
+      Blinks: []
+      CameraShots: []
+      SlowCues: []
+      SheatheGrip: 0
+      UseHeight: 0
+      Height: 0
+      AreaHits: []
+      Waves:
+      - At: 0.345
+        Prefab: {fileID: 9001466039788602040, guid: 356f09040e423c54abff375914bd7792, type: 3}
+        Forward: 0.8
+        Up: 1
+        ToCenter: 0
+        Roll: 0
+        Yaw: -30
+        Damage: 0
+        ElementAmount: 0
+        Scale: 0.8
+        HoldTime: 0
+        HoldSpeed: 1.5
+        DashSpeed: 20
+        ArriveFeel: {fileID: 0}
+        MirrorCount: 0
+      - At: 0.345
+        Prefab: {fileID: 9001466039788602040, guid: 356f09040e423c54abff375914bd7792, type: 3}
+        Forward: 0.8
+        Up: 1
+        ToCenter: 0
+        Roll: 0
+        Yaw: 0
+        Damage: 0
+        ElementAmount: 0
+        Scale: 0.8
+        HoldTime: 0
+        HoldSpeed: 1.5
+        DashSpeed: 20
+        ArriveFeel: {fileID: 0}
+        MirrorCount: 0
+      - At: 0.345
+        Prefab: {fileID: 9001466039788602040, guid: 356f09040e423c54abff375914bd7792, type: 3}
+        Forward: 0.8
+        Up: 1
+        ToCenter: 0
+        Roll: 0
+        Yaw: 30
+        Damage: 0
+        ElementAmount: 0
+        Scale: 0.8
+        HoldTime: 0
+        HoldSpeed: 1.5
+        DashSpeed: 20
+        ArriveFeel: {fileID: 0}
+        MirrorCount: 0
+      HoldEnemies: []
+      Path:
+        Enabled: 0
+        At: 0.3
+        Effects: []
+        FollowUpCount: 3
+        FirstDelay: 0.1
+        Interval: 0.12
+        Radius: 1.5
+        Damage: 5
+        ElementAmount: 2
+        HitFeel: {fileID: 0}
+      WaitForAttack: 0
+    NextInputStart: 0.5
+    RecoveryStart: 1
+  _comboResetTime: 0.5
+  _autoAimRange: 4

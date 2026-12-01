@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 334c61c8ac729284a938873e8ef5686a, type: 3}
+  m_Name: RainBullet-Cut2-GunUpPullBack
+  m_EditorClassIdentifier: Assembly-CSharp::CameraShotEffect
+  _shot:
+    Mode: 0
+    BlendTime: 0.15
+    FovStart: 40
+    FovEnd: 58
+    FovTime: 1
+    Distance: 2.2
+    PivotHeight: 1.2
+    CameraHeight: -0.8
+    SideOffset: 0.9
+    LookBias: 0.25
+    VerticalFollow: 0.5
+    Angle: -35
+    AngleSpeed: 0
+    TurnSmoothTime: 0
+    UseMotion: 1
+    MotionTime: 1
+    DistanceEnd: 6
+    CameraHeightEnd: -1.8
+    LookHeightStart: 0.6
+    LookHeightEnd: 3.5
+    VerticalSmoothTime: 0

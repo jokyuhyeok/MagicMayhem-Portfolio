@@ -1,0 +1,146 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8404ff61b8c93eb499db414f307792c1, type: 3}
+  m_Name: SO_EmpowerStrikeSkill
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerASkillData
+  _steps:
+  - Id: Lunge
+    StateName: HitBodyBackLunge
+    EndNormalizedTime: 0.29
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1
+    Movement: 1
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    MoveCancelStart: 0
+    Cues: []
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 1036830a4b5b4224db2e3790e526de72, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: PerfectDodge
+    StateName: PerfectDodge
+    EndNormalizedTime: 0.5
+    CrossFade: 0.08
+    StartNormalizedTime: 0.2
+    Speed: 1
+    Movement: 1
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    MoveCancelStart: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 1
+      EventName: OnFire
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 9ef0b0419da60ad49a0ca32cc4056938, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.16
+      Profile: {fileID: 11400000, guid: 31230f2daa4fe934f90490f39be41670, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.16
+      Profile: {fileID: 11400000, guid: 293021fd92e41b0419df8af1949feadb, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.16
+      Profile: {fileID: 11400000, guid: 91cdb1564a859e143909682341912687, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 411c247b9c7bee34590f7135659ddfc2, type: 2}
+      ShakeAlongAim: 0
+    Effects: []
+    BulletPrefab: {fileID: 0}
+  - Id: SlideRoll
+    StateName: RollFrontTurnBackInplace
+    EndNormalizedTime: 0.95
+    CrossFade: 0.08
+    StartNormalizedTime: 0
+    Speed: 1.5
+    Movement: 1
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    MoveCancelStart: 0.35
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 209b15692e8a63a48b354dbf14c271d3, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.5
+      Profile: {fileID: 11400000, guid: 37df2950271114f469492de8a5137028, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 3c4f81dad1197ac46a7c1abeee2fd79a, type: 2}
+    BulletPrefab: {fileID: 0}
+  _cooldown: 0
+  _noTargetDistance: 8
+  _loopStart: 0
+  _loopStartId: 
+  _loopEnd: 0
+  _loopEndId: 
+  _loopCount: 1
+  _loopSpeedFrom: 1
+  _loopSpeedTo: 1.5
+  _loopSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _loopFeelTo: 1
+  _landFeel: {fileID: 0}
+  _moodFeel: {fileID: 0}
+  _lockLookInput: 0
+  _darkenSky: 0
+  _blockPartySwitch: 0

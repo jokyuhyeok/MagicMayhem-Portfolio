@@ -1,0 +1,237 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8404ff61b8c93eb499db414f307792c1, type: 3}
+  m_Name: SO_SnipingSkillNoAction-V2
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerASkillData
+  _steps:
+  - Id: SnipingSkill2
+    StateName: SnipingSkill2
+    EndNormalizedTime: 1
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1.7
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    MoveCancelStart: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 17440c542817898448c5b19465b1e70c, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: e9387bb7d10245c38037b4ae1d212d1f, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: a7f59901979b43a890d451117bf3cdf5, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: a0e5186690b6f464fbc183f316ee94ff, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: SnipingSkill3
+    StateName: SnipingSkill3
+    EndNormalizedTime: 0.65
+    CrossFade: 0.05
+    StartNormalizedTime: 0.45
+    Speed: 2.3
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    MoveCancelStart: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5d3b1a37637d47f4fb3b23daae731a0e, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: e001b54c44fb424d9ef7886fdc5f6048, type: 2}
+      ShakeAlongAim: 1
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 06fd23bfa45d6a241a4ff234e29fc057, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: c975eb228c9f4bc990576317e14dc760, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: e8828c72e7644a06a7ebb35758281e80, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 00603f18f3a16334c99bde80316ce49b, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: SnipingSkill4
+    StateName: SnipingSkill4
+    EndNormalizedTime: 0.6
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1.5
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    MoveCancelStart: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 80f85f283b194df3949d3480628031b6, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 38f5f4312978de049a3d35cd6afa8044, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: SnipingSkill5
+    StateName: SnipingSkill5
+    EndNormalizedTime: 0.8
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1.25
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 0
+    MoveCancelStart: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 5d3b1a37637d47f4fb3b23daae731a0e, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.14
+      Profile: {fileID: 11400000, guid: 183483505827455e953d46c95d06f706, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: d07a1193f1eb41fcbae9699b59d4da9c, type: 2}
+      ShakeAlongAim: 1
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: a3d0a22d34584031afe86083534d3453, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: c514f9cdbb50e664585590dc41eff62e, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.14
+      Effect: {fileID: 11400000, guid: 976ffb1520b449f9abfd093dd9011ae1, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.68
+      Effect: {fileID: 11400000, guid: 04a1d891a8a34bf9b4c0390869e526de, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 7128a44aa62c451bbd7c7b8ff270b309, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: ccb68bd22faa4fc8b8e16ecd7fa87e68, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: d17e915e592f4ae299159a342e7f3530, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 1
+      Effect: {fileID: 11400000, guid: 539b687374f6b894c88d83fc2f209aea, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.7
+      Effect: {fileID: 11400000, guid: aafb1fbea3f41224084c9772cc72db6a, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.3
+      Effect: {fileID: 11400000, guid: ba789935ac300ac45ba2b4a809f10f7c, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 00603f18f3a16334c99bde80316ce49b, type: 2}
+    - UseAnimationEvent: 1
+      EventName: Shot
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: e257cca2da6dac0448eebf90f4c428a5, type: 2}
+    BulletPrefab: {fileID: 0}
+  _cooldown: 5
+  _noTargetDistance: 8
+  _loopStart: 0
+  _loopStartId: 
+  _loopEnd: 1
+  _loopEndId: 
+  _loopCount: 1
+  _loopSpeedFrom: 1
+  _loopSpeedTo: 1.35
+  _loopSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 1
+      outSlope: 1
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _loopFeelTo: 1.3
+  _landFeel: {fileID: 11400000, guid: 695f8e88da554dd28fb6c659143f953b, type: 2}
+  _moodFeel: {fileID: 11400000, guid: 566fb7c433382d54faf93c5efa868c7e, type: 2}
+  _lockLookInput: 0
+  _darkenSky: 0
+  _blockPartySwitch: 0
+  _invincible: 1

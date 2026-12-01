@@ -1,0 +1,247 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ad4d21e6c51d1b4cb7fcdc02233754a, type: 3}
+  m_Name: Skill_PlayerB_PerfectDodgeCounter
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBSkillData
+  _pieces:
+  - StateName: Skill1_Approach
+    Clip: {fileID: 7400000, guid: 99662c5873139e64aadbeca8a2b923ff, type: 2}
+    ClipStart: 0.05
+    ClipEnd: 0.4
+    BlendTime: 0.02
+    Speed: 5
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0
+    HoldSpeed: 0.1
+    Movement: 1
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 1
+    PathRadius: 1.4
+    TimedFeels: []
+    Effects:
+    - At: 0
+      Prefab: {fileID: 1028319793789016065, guid: 5b0d934a29fa3cc49a595eb2dc781982, type: 3}
+      OnGround: 0
+      AtSwordTip: 0
+      Offset: {x: 0, y: 0, z: 0}
+      Rotation: {x: 0, y: 0, z: 0}
+      Scale: 1.2
+      Lifetime: 1.5
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 1.8
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 0
+    Blinks: []
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves: []
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  - StateName: PerfectCounter_Slash
+    Clip: {fileID: 7400000, guid: 00177570576d0fc43bde90fd9bf1185a, type: 2}
+    ClipStart: 0.15
+    ClipEnd: 0.5
+    BlendTime: 0.06
+    Speed: 3
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0.08
+    HoldSpeed: 0.15
+    Movement: 1
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 1
+    PathRadius: 1.4
+    TimedFeels: []
+    Effects:
+    - At: 0.25
+      Prefab: {fileID: 7375629768036343608, guid: f47d4f5342688b7468bd38730e2757f6, type: 3}
+      OnGround: 0
+      AtSwordTip: 0
+      Offset: {x: 0, y: 0, z: 0.6}
+      Rotation: {x: 0, y: 0, z: 0}
+      Scale: 1.3
+      Lifetime: 1.5
+    - At: 0.27
+      Prefab: {fileID: 4258062595959007045, guid: c1f1eed2dff912943b49de20df219f5e, type: 3}
+      OnGround: 0
+      AtSwordTip: 0
+      Offset: {x: 0, y: 0, z: 1.4}
+      Rotation: {x: 0, y: 0, z: 0}
+      Scale: 2
+      Lifetime: 2
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 0.7
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 0.35
+    MoveEase: 1
+    OrbitAngle: 0
+    Blinks: []
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits:
+    - At: 0.27
+      Radius: 2
+      Damage: 40
+      ElementAmount: 10
+      HitFeel: {fileID: 11400000, guid: 11ee80010930dca40b5196f48cd0e126, type: 2}
+      Effect: {fileID: 4244315372882057093, guid: 52bf206d3a83f3940b0bbcd9b28a2ddc, type: 3}
+      EffectYaw: 90
+      EffectHeight: 1.740473
+      AtTargetBody: 1
+      EffectScale: 1
+    Waves: []
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  _cooldown: 0
+  _maxCharges: 1
+  _comboSizes: 
+  _comboInterval: 0.8
+  _noTargetUsesAllCharges: 0
+  _superArmor: 1
+  _canDodgeCancel: 0
+  _enhanceLeft:
+    CooldownScale: 1
+    DamageScale: 1
+    ExplosionElementAmount: -1
+  _enhanceRight:
+    CooldownScale: 1
+    DamageScale: 1
+    ExplosionElementAmount: -1
+  _targetRange: 8
+  _recentTargetTime: 0
+  _noTargetDistance: 4
+  _timeResumeTime: 0.3
+  _useExplosion: 0
+  _explosionPiece: 5
+  _explosionTime: 0.5
+  _explosionRadius: 3
+  _explosionDamage: 30
+  _explosionElementAmount: 15
+  _explosionWallMask:
+    serializedVersion: 2
+    m_Bits: 247
+  _explosionFeel: {fileID: 0}
+  _explosionEffect:
+    Prefab: {fileID: 0}
+    Height: 0
+    Yaw: 0
+    Tilt: 0
+    Scale: 1
+    SkipTime: 0
+    PlaySpeed: 1
+    Lifetime: 1.5
+  _useExplosionShot: 0
+  _explosionCameraShot:
+    Mode: 1
+    BlendTime: 0.35
+    FovStart: 60
+    FovEnd: 48
+    FovTime: 3
+    Distance: 9
+    PivotHeight: 1.6
+    CameraHeight: 3.5
+    SideOffset: 0.45
+    LookBias: 0.25
+    VerticalFollow: 0.5
+    Angle: -60
+    AngleSpeed: 12
+    FollowTarget: 0
+    TurnSmoothTime: 0
+    UseMotion: 0
+    MotionTime: 1
+    FastStart: 0
+    LookBiasEnd: -1
+    VerticalFollowEnd: -1
+    DistanceEnd: 9
+    CameraHeightEnd: 3.5
+    LookHeightStart: 0
+    LookHeightEnd: 0
+    ShakeStrength: 0
+    ShakeSpeed: 28
+    VerticalSmoothTime: 0
+  _cutscene:
+    Use: 0
+    Video: {fileID: 0}
+    PlaceholderTime: 2
+    UseEndCamera: 1
+    EndTargetDistance: 0
+    EndCameraOffset: {x: 0.3, y: 0.2, z: -3.5}
+    EndLookOffset: {x: 0, y: 0.6, z: 4}
+    EndFov: 50
+    FlashTime: 0.15
+    FlashColor: {r: 1, g: 1, b: 1, a: 1}
+    Range: 30
+    Angle: 60
+    Damage: 100
+    ElementAmount: 30
+    HitFeel: {fileID: 0}
+    HitEffect: {fileID: 0}
+    HitEffectScale: 1
+    HitEffectLifetime: 1.5

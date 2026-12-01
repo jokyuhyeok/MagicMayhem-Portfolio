@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9acd498a1ecccf04e80751960345a40e, type: 3}
+  m_Name: EmpowerStrike-SpringLunge
+  m_EditorClassIdentifier: Assembly-CSharp::SpringLungeEffect
+  _stopDistance: 4
+  _coilDistance: 0.7
+  _overshoot: 0.45
+  _arcWidth: 2.2
+  _arcSide: 0
+  _arcHeight: 0.35
+  _coilTime: 0.18
+  _launchTime: 0.42
+  _settleTime: 0.16
+  _slideSharpness: 6
+  _useSlow: 1
+  _slowScale: 0.12
+  _slowPriority: 12
+  _slowVisual: {fileID: 11400000, guid: 59e68cb7cd284054f8761b92871491e9, type: 2}
+  _slowBlendOut: 0.25
+  _coilFeel: {fileID: 11400000, guid: f8d67bee41871ba4d95a8e6babbd201d, type: 2}
+  _launchFeel: {fileID: 11400000, guid: 48e30d821e70fa34884830df89177f61, type: 2}
+  _impactFeel: {fileID: 11400000, guid: 428605c36a1ed9443b15c0b9936c6b88, type: 2}
+  _settleFeel: {fileID: 11400000, guid: b64db171b57f706408f05779d53296b5, type: 2}
+  _onImpact: {fileID: 11400000, guid: 4bfc004a2748c1c46b48d2b41be64a3d, type: 2}
+  _feetBelowAim: 1
+  _obstacleMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  _clearanceRadius: 0.4

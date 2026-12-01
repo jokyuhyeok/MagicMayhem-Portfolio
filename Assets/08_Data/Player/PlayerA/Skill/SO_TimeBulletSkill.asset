@@ -1,0 +1,232 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8404ff61b8c93eb499db414f307792c1, type: 3}
+  m_Name: SO_TimeBulletSkill
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerASkillData
+  _steps:
+  - Id: TimeBulletSkill1
+    StateName: TimeBulletSkill1
+    EndNormalizedTime: 0.775
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.4
+      Profile: {fileID: 11400000, guid: 149339f9b4ca2604485b6cf269c12f49, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: 17440c542817898448c5b19465b1e70c, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: e95662d9c373d2b40b7d3de622b1e0fa, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 371d84e4fad71db4b9f515c4869e4249, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: d6ef5f0ab9cdb2f4dac90116ef0771c7, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: TimeBulletSkill2
+    StateName: TimeBulletSkill2
+    EndNormalizedTime: 1
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: ec3658e4f482dd449a0c94bd78bc35fd, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.3
+      Profile: {fileID: 11400000, guid: eedb264393591274ba62e15fcb7c9f55, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: d1bcba969f2c90049a09ef330b684b57, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: a984c0d5e04f3484eb5b69bf9ac99a73, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: TimeBulletSkill3
+    StateName: TimeBulletSkill3
+    EndNormalizedTime: 1
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: ec3658e4f482dd449a0c94bd78bc35fd, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.3
+      Profile: {fileID: 11400000, guid: eedb264393591274ba62e15fcb7c9f55, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: ce1a096b3309a4c40b3669e7387ba67c, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: a984c0d5e04f3484eb5b69bf9ac99a73, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: TimeBulletSkill4
+    StateName: TimeBulletSkill4
+    EndNormalizedTime: 1
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 0
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Profile: {fileID: 11400000, guid: ec3658e4f482dd449a0c94bd78bc35fd, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.3
+      Profile: {fileID: 11400000, guid: eedb264393591274ba62e15fcb7c9f55, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 26113f145a7fed74586e790705ae3a97, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: a984c0d5e04f3484eb5b69bf9ac99a73, type: 2}
+    BulletPrefab: {fileID: 0}
+  - Id: TimeBulletSkill5
+    StateName: TimeBulletSkill5
+    EndNormalizedTime: 0.5
+    CrossFade: 0.05
+    StartNormalizedTime: 0
+    Speed: 1
+    Movement: 0
+    HoldAtApex: 0
+    RotateBody: 1
+    ApplyGravity: 1
+    Cues:
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.28
+      Profile: {fileID: 11400000, guid: 2063cbd7837bf3c4e8ff215df0377cf0, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.4
+      Profile: {fileID: 11400000, guid: 9f59619ab3291f84198aa5475e1a67c8, type: 2}
+      ShakeAlongAim: 0
+    - UseImpact: 0
+      UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.4
+      Profile: {fileID: 11400000, guid: 910aec426a07965448a23c84e6653a1e, type: 2}
+      ShakeAlongAim: 0
+    Effects:
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 39d6f8e58acc5034ba01a8e134a9570a, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0.5
+      Effect: {fileID: 11400000, guid: dde85c72d048f7145995d423ad805dbc, type: 2}
+    - UseAnimationEvent: 0
+      EventName: 
+      NormalizedTime: 0
+      Effect: {fileID: 11400000, guid: 326e0d41c4c33f144afc8be6bded5c66, type: 2}
+    BulletPrefab: {fileID: 0}
+  _cooldown: 5
+  _noTargetDistance: 8
+  _loopStart: 1
+  _loopStartId: TimeBulletSkill2
+  _loopEnd: 3
+  _loopEndId: TimeBulletSkill4
+  _loopCount: 3
+  _loopSpeedFrom: 1
+  _loopSpeedTo: 3
+  _loopSpeedCurve:
+    serializedVersion: 2
+    m_Curve:
+    - serializedVersion: 3
+      time: 0
+      value: 0
+      inSlope: 2
+      outSlope: 2
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    - serializedVersion: 3
+      time: 1
+      value: 1
+      inSlope: 0
+      outSlope: 0
+      tangentMode: 0
+      weightedMode: 0
+      inWeight: 0
+      outWeight: 0
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  _loopFeelTo: 1
+  _landFeel: {fileID: 0}
+  _moodFeel: {fileID: 11400000, guid: 566fb7c433382d54faf93c5efa868c7e, type: 2}
+  _lockLookInput: 0
+  _darkenSky: 0

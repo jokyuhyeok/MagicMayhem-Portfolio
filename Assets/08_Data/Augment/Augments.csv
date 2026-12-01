@@ -1,0 +1,6 @@
+id,name,stat_type,value_kind,silver,gold,prism,select_description,confirm_description
+max_health_01,강철 같은 심장,MaxHp,Flat,20,30,45,최대 체력이 {value} 증가합니다.,최대체력 : {MaxHealth} -> {MaxHealth + value}\n
+attack_power_01,일반공격 강화,BasicAttackPower,Percent,5,10,15,일반공격의 공격력이 {value}% 증가합니다.,일반공격 공격력 : {AtkDamage} -> {AtkDamage + value}
+skill_damage_01,스킬 데미지 강화,SkillDamage,Percent,5,10,15,스킬 데미지가 {value}% 증가합니다.,스킬 데미지 : {SkillDamage} -> {SkillDamage + value}
+element_gain_01,속성 증폭,ElementGain,Percent,15,25,45,속성 누적치가 {value}% 증가합니다.,속성 누적치 : {ElementGain} -> {ElementGain + value}
+random_augment_01,???,RandomAugment,Flat,1,1,1,무작위 증강 1개를 즉시 획득합니다.,전체 증강 중 1개를 획득합니다. 등급이 바뀔 수도 있습니다.

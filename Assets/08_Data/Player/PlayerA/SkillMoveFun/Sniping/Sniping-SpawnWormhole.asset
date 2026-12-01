@@ -1,0 +1,43 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d792bab8993ec9b47978ea9a736ae75f, type: 3}
+  m_Name: Sniping-SpawnWormhole
+  m_EditorClassIdentifier: Assembly-CSharp::SpawnWormholeEffect
+  _wormholePrefab: {fileID: 1468734644961236359, guid: b67408ee5323c394e908dfdbdaac4824, type: 3}
+  _emitterLocalOffset: {x: 0, y: 6, z: 0}
+  _fireAxisLocal: {x: 0, y: -1, z: 0}
+  _lifetime: 1.8
+  _turnSpeed: 360
+  _count: 1
+  _maxConcurrent: 6
+  _stagger: 0.12
+  _forwardRange: {x: -1.8, y: -1.2}
+  _sideRange: {x: 0, y: 0}
+  _heightRange: {x: 0.6, y: 1}
+  _minSpacing: 1.2
+  _clearanceRadius: 0.4
+  _vfxScale: 0.375
+  _playbackSpeed: 0.8
+  _fireEventName: Shot
+  _maxEventWait: 2
+  _laserSpeed: 150
+  _aimConvergence: 0.85
+  _portalGrowTime: 0.35
+  _portalStartScale: 0.1
+  _portalSpinSpeed: 720
+  _portalSpinTime: 0.9
+  _enemyHitPrefab: {fileID: 1740167582376829852, guid: 083ccb41a9fb3d04890b390a9e7e4a79, type: 3}
+  _enemyHitLifetime: 2
+  _laserLightningCount: 3
+  _damageMultiplier: 0.5
+  _hitInterval: 0.08
+  _debugDraw: 0

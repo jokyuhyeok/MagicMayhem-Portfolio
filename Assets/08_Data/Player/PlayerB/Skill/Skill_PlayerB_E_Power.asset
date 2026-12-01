@@ -1,0 +1,692 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ad4d21e6c51d1b4cb7fcdc02233754a, type: 3}
+  m_Name: Skill_PlayerB_E_Power
+  m_EditorClassIdentifier: Assembly-CSharp::PlayerBSkillData
+  _pieces:
+  - StateName: Skill1_KatanaStart
+    Clip: {fileID: 7400000, guid: e311e472595035b48802871069604629, type: 2}
+    ClipStart: 0
+    ClipEnd: 0.73
+    BlendTime: 0.1
+    Speed: 1
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0
+    HoldSpeed: 0.1
+    Movement: 6
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 4
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks: []
+    CameraShots:
+    - At: 0
+      CameraShot:
+        Mode: 1
+        BlendTime: 0.4
+        BlendWhenContinuing: 0
+        ResetAngleWhenContinuing: 0
+        FovStart: 55
+        FovEnd: 50
+        FovTime: 4
+        Distance: 7
+        PivotHeight: 1.6
+        CameraHeight: 1.8
+        SideOffset: 0.45
+        LookBias: 0.5
+        VerticalFollow: 0
+        Angle: -8
+        AngleSpeed: -5
+        FollowTarget: 0
+        TurnSmoothTime: 0
+        UseMotion: 1
+        MotionTime: 1
+        FastStart: 0
+        LookBiasEnd: -1
+        VerticalFollowEnd: -1
+        DistanceEnd: 7
+        CameraHeightEnd: 1.8
+        LookHeightStart: 1
+        LookHeightEnd: 1
+        IgnoreObstacles: 0
+        ShakeStrength: 0
+        ShakeSpeed: 28
+        VerticalSmoothTime: 0
+      FastStart: 0
+      FromCastPosition: 1
+      UseBlendCurve: 1
+      BlendCurve:
+        serializedVersion: 2
+        m_Curve:
+        - serializedVersion: 3
+          time: 0
+          value: 0
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        - serializedVersion: 3
+          time: 1
+          value: 1
+          inSlope: 0
+          outSlope: 0
+          tangentMode: 0
+          weightedMode: 0
+          inWeight: 0
+          outWeight: 0
+        m_PreInfinity: 2
+        m_PostInfinity: 2
+        m_RotationOrder: 4
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves: []
+    Sounds: []
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  - StateName: Skill1_PowerAttack
+    Clip: {fileID: 7400000, guid: e52a9e905cf7b5e42aa4eb44b15f8e26, type: 2}
+    ClipStart: 0.06
+    ClipEnd: 0.24
+    BlendTime: 0
+    Speed: 1.6
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0.05
+    HoldSpeed: 0
+    Movement: 6
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 4
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks:
+    - At: 0.06
+      Angle: 45
+      Distance: 0
+      Feel: {fileID: 11400000, guid: c0bd1fa3a36bf2f45a36e013157887a9, type: 2}
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves:
+    - At: 0.14
+      Prefab: {fileID: 901798156089359155, guid: 7d8262af91a64de40a2f3221d6be5c3c, type: 3}
+      Forward: 0.8
+      Up: 1.015
+      ToCenter: 1
+      Roll: 0
+      Yaw: 0
+      Damage: 10
+      ElementAmount: 2.4
+      Scale: 1.43
+      HoldTime: 0.08
+      HoldSpeed: 1.5
+      DashSpeed: 30
+      ArriveFeel: {fileID: 11400000, guid: e6b4067c0c395634da551036aa89206a, type: 2}
+      MirrorCount: 0
+    Sounds:
+    - At: 0.14
+      Sound: "B E \uAC80\uAE30"
+      Count: 1
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  - StateName: Skill1_PowerAttack
+    Clip: {fileID: 7400000, guid: c104220f55fd65f4d9efb896a83f5801, type: 2}
+    ClipStart: 0.1
+    ClipEnd: 0.21
+    BlendTime: 0
+    Speed: 1.5
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0.05
+    HoldSpeed: 0
+    Movement: 6
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 4
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks:
+    - At: 0.1
+      Angle: -75
+      Distance: 0
+      Feel: {fileID: 11400000, guid: 9da70db44d4c35942a204109e92af4f1, type: 2}
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves:
+    - At: 0.15
+      Prefab: {fileID: 901798156089359155, guid: 7d8262af91a64de40a2f3221d6be5c3c, type: 3}
+      Forward: 0.8
+      Up: 1.0865
+      ToCenter: 1
+      Roll: 0
+      Yaw: 0
+      Damage: 10
+      ElementAmount: 2.4
+      Scale: 1.573
+      HoldTime: 0.12
+      HoldSpeed: 1.5
+      DashSpeed: 34
+      ArriveFeel: {fileID: 11400000, guid: e6b4067c0c395634da551036aa89206a, type: 2}
+      MirrorCount: 0
+    Sounds:
+    - At: 0.15
+      Sound: "B E \uAC80\uAE30"
+      Count: 1
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  - StateName: Skill1_PowerAttack
+    Clip: {fileID: 7400000, guid: c104220f55fd65f4d9efb896a83f5801, type: 2}
+    ClipStart: 0.26
+    ClipEnd: 0.38
+    BlendTime: 0
+    Speed: 1.65
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0.05
+    HoldSpeed: 0
+    Movement: 6
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 4
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks:
+    - At: 0.26
+      Angle: 90
+      Distance: 0
+      Feel: {fileID: 11400000, guid: b17debb445c195a4ca323e6810ea7b08, type: 2}
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves:
+    - At: 0.32
+      Prefab: {fileID: 901798156089359155, guid: 7d8262af91a64de40a2f3221d6be5c3c, type: 3}
+      Forward: 0.8
+      Up: 1.1580001
+      ToCenter: 1
+      Roll: 0
+      Yaw: 0
+      Damage: 10
+      ElementAmount: 2.4
+      Scale: 1.7160001
+      HoldTime: 0.16
+      HoldSpeed: 1.5
+      DashSpeed: 38
+      ArriveFeel: {fileID: 11400000, guid: bf2326cbff0efa048b13c11d2e500d46, type: 2}
+      MirrorCount: 0
+    Sounds:
+    - At: 0.32
+      Sound: "B E \uAC80\uAE30"
+      Count: 1
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  - StateName: Skill1_PowerAttack
+    Clip: {fileID: 7400000, guid: e52a9e905cf7b5e42aa4eb44b15f8e26, type: 2}
+    ClipStart: 0.06
+    ClipEnd: 0.24
+    BlendTime: 0
+    Speed: 1.6
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0.05
+    HoldSpeed: 0
+    Movement: 6
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 1
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 4
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks:
+    - At: 0.06
+      Angle: -35
+      Distance: 0
+      Feel: {fileID: 11400000, guid: c7fb028499d0d224b89e9b9a31ba6b49, type: 2}
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves:
+    - At: 0.14
+      Prefab: {fileID: 901798156089359155, guid: 7d8262af91a64de40a2f3221d6be5c3c, type: 3}
+      Forward: 0.8
+      Up: 1.2294999
+      ToCenter: 1
+      Roll: 0
+      Yaw: 0
+      Damage: 10
+      ElementAmount: 2.4
+      Scale: 1.8589998
+      HoldTime: 0.2
+      HoldSpeed: 1.5
+      DashSpeed: 42
+      ArriveFeel: {fileID: 11400000, guid: bf2326cbff0efa048b13c11d2e500d46, type: 2}
+      MirrorCount: 0
+    Sounds:
+    - At: 0.14
+      Sound: "B E \uAC80\uAE30"
+      Count: 3
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  - StateName: Skill1_PowerAttack
+    Clip: {fileID: 7400000, guid: 579240ebae350ee45a6379a811053513, type: 2}
+    ClipStart: 0.3667
+    ClipEnd: 0.534
+    BlendTime: 0
+    Speed: 1
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0
+    HoldSpeed: 0.05
+    Movement: 6
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 2
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 4
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks:
+    - At: 0.3667
+      Angle: 0
+      Distance: 5
+      Feel: {fileID: 0}
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 0
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves:
+    - At: 0.39
+      Prefab: {fileID: 901798156089359155, guid: 7d8262af91a64de40a2f3221d6be5c3c, type: 3}
+      Forward: 0.8
+      Up: 1.301
+      ToCenter: 1
+      Roll: 0
+      Yaw: 0
+      Damage: 10
+      ElementAmount: 2.4
+      Scale: 2.0019999
+      HoldTime: 0.25
+      HoldSpeed: 1.5
+      DashSpeed: 48
+      ArriveFeel: {fileID: 11400000, guid: 11ee80010930dca40b5196f48cd0e126, type: 2}
+      MirrorCount: 2
+    Sounds:
+    - At: 0.39
+      Sound: "B E \uAC80\uAE30"
+      Count: 3
+    HoldEnemies: []
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  - StateName: Skill1_PowerAttack
+    Clip: {fileID: 7400000, guid: 579240ebae350ee45a6379a811053513, type: 2}
+    ClipStart: 0.534
+    ClipEnd: 0.86
+    BlendTime: 0
+    Speed: 2
+    SpeedCurve:
+      serializedVersion: 2
+      m_Curve: []
+      m_PreInfinity: 2
+      m_PostInfinity: 2
+      m_RotationOrder: 4
+    HoldTime: 0.2
+    HoldSpeed: 0.05
+    Movement: 6
+    RootMotionScale: 0
+    RootMotionForwardOnly: 0
+    UseRootRotation: 0
+    HitWindows: []
+    HitShape: 0
+    PathRadius: 1.2
+    TimedFeels: []
+    Effects: []
+    Facing: 2
+    TurnSpeed: 0
+    TurnRight: 0
+    Distance: 4
+    MinBackstep: 2
+    SideOffset: 1
+    DashBrakeTime: 0
+    DashBrakeAt: 0.45
+    OrbitDepth: 0
+    ReachAt: 1
+    MoveEase: 1
+    OrbitAngle: 360
+    Blinks: []
+    CameraShots: []
+    SlowCues: []
+    SheatheGrip: 1
+    UseHeight: 0
+    Height: 0
+    AreaHits: []
+    Waves: []
+    Sounds:
+    - At: 0.534
+      Sound: "B E \uB0A9\uB3C4 \uAC80\uC18C\uB9AC"
+      Count: 1
+    - At: 0.81
+      Sound: "B E \uB0A9\uB3C4 \uD3ED\uBC1C"
+      Count: 1
+    - At: 0.81
+      Sound: "B E \uB0A9\uB3C4 \uD3ED\uBC1C \uAC15\uD654"
+      Count: 1
+    HoldEnemies:
+    - At: 0
+      Radius: 6
+      Duration: 1.0150002
+      AttackDelay: 0.5
+    Path:
+      Enabled: 0
+      At: 0.3
+      Effects: []
+      FollowUpCount: 3
+      FirstDelay: 0.1
+      Interval: 0.12
+      Radius: 1.5
+      Damage: 5
+      ElementAmount: 2
+      HitFeel: {fileID: 0}
+    WaitForAttack: 0
+  _cooldown: 10
+  _maxCharges: 1
+  _comboSizes: 
+  _comboInterval: 0.8
+  _noTargetUsesAllCharges: 0
+  _superArmor: 1
+  _canDodgeCancel: 0
+  _enhanceLeft:
+    CooldownScale: 0.7
+    DamageScale: 1
+    ExplosionElementAmount: -1
+    EnhancedSkill: {fileID: 0}
+  _enhanceRight:
+    CooldownScale: 1
+    DamageScale: 1
+    ExplosionElementAmount: 100
+    EnhancedSkill: {fileID: 0}
+  _targetRange: 12
+  _recentTargetTime: 0
+  _noTargetDistance: 8
+  _timeResumeTime: 0.6
+  _useExplosion: 1
+  _explosionPiece: 6
+  _explosionTime: 0.81
+  _explosionRadius: 3.5
+  _explosionDamage: 30
+  _explosionElementAmount: 18
+  _explosionWallMask:
+    serializedVersion: 2
+    m_Bits: 247
+  _explosionFeel: {fileID: 11400000, guid: 4070b2f07c2cbbc46acc18b11bcd0d3b, type: 2}
+  _explosionEffect:
+    Prefab: {fileID: 5011422705881722773, guid: 9801aa53db7cee940956439b6b01bb63, type: 3}
+    Height: 0
+    Yaw: 0
+    Tilt: 0
+    Scale: 1.6379999
+    SkipTime: 0.12
+    PlaySpeed: 1
+    Lifetime: 2.3
+  _useExplosionShot: 0
+  _explosionCameraShot:
+    Mode: 1
+    BlendTime: 0.1
+    BlendWhenContinuing: 0
+    ResetAngleWhenContinuing: 0
+    FovStart: 70
+    FovEnd: 50
+    FovTime: 1
+    Distance: 13
+    PivotHeight: 1.6
+    CameraHeight: 4
+    SideOffset: 0.45
+    LookBias: 0.3
+    VerticalFollow: 0.5
+    Angle: -30
+    AngleSpeed: 15
+    FollowTarget: 0
+    TurnSmoothTime: 0
+    UseMotion: 0
+    MotionTime: 1
+    FastStart: 0
+    LookBiasEnd: -1
+    VerticalFollowEnd: -1
+    DistanceEnd: 9
+    CameraHeightEnd: 3.5
+    LookHeightStart: 0
+    LookHeightEnd: 0
+    IgnoreObstacles: 0
+    ShakeStrength: 0
+    ShakeSpeed: 28
+    VerticalSmoothTime: 0
+  _useMirrorClones: 1
+  _mirrorCount: 2
+  _mirrorStartPiece: 4
+  _mirrorMergePiece: 6
+  _mirrorMergeTime: 0.15
+  _cutscene:
+    Use: 0
+    Video: {fileID: 0}
+    PlaceholderTime: 2
+    UseEndCamera: 1
+    EndTargetDistance: 0
+    EndCameraOffset: {x: 0.3, y: 0.2, z: -3.5}
+    EndLookOffset: {x: 0, y: 0.6, z: 4}
+    EndFov: 50
+    FlashTime: 0.15
+    FlashColor: {r: 1, g: 1, b: 1, a: 1}
+    Range: 30
+    Angle: 60
+    Damage: 100
+    ElementAmount: 30
+    HitFeel: {fileID: 0}
+    HitEffect: {fileID: 0}
+    HitEffectScale: 1
+    HitEffectLifetime: 1.5

@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8422566bc16e8e647b2b331d0261e290, type: 3}
+  m_Name: B_Floor1_Left
+  m_EditorClassIdentifier: Assembly-CSharp::UI.Skill.SkillEnhanceUIData
+  Skill: {fileID: 11400000, guid: a8cee445e9c0aef4595328732a77debe, type: 2}
+  NodeName: "\uAEBC\uC9C0\uC9C0 \uC54A\uB294 \uAE30\uC138"
+  Icon: {fileID: 21300000, guid: 7ecf1609cc6a5324fb6e8098d88c5827, type: 2}
+  Description1: "\uAEBC\uC838\uAC00\uB294 \uC794\uBD88\uC5D0 \uB2E4\uC2DC \uD798\uC744
+    \uBD88\uC5B4\uB123\uC5B4 \uB2E4\uC74C \uACF5\uACA9\uC744 \uBE60\uB974\uAC8C \uC900\uBE44\uD55C\uB2E4"
+  Description2: "\uC794\uD654\uB3C4\uC758 \uCDA9\uC804\uC2DC\uAC04\uC774 \uAC10\uC18C\uD569\uB2C8\uB2E4"

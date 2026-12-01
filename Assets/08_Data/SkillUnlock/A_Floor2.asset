@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 081f5133b1dd3324096d4facd3dbb5c9, type: 3}
+  m_Name: A_Floor2
+  m_EditorClassIdentifier: Assembly-CSharp::UI.Skill.SkillUIData
+  SkillName: "\uB1CC\uBA85\uC9D1\uD589"
+  Description: "\uC804\uBC29\uC5D0 \uBC88\uAC1C\uD0C4\uD658\uB4E4\uC744 \uBE60\uB974\uAC8C
+    \uBC1C\uC0AC\uD55C \uD6C4 \n\uC751\uC9D1\uB41C \uBC88\uAC1C \uD3ED\uBC1C\uC744
+    \uC77C\uC73C\uD0A8\uB2E4"
+  Key: 1
+  Icon: {fileID: 21300000, guid: 0b91e4164dfc1b642b22e3dd169a1fa2, type: 3}
+  PreviewClip: {fileID: 32900000, guid: fda91dea74f2f1f4db31a71f395f3eaf, type: 3}
+  EnhanceIcons:
+  - {fileID: 21300000, guid: d97327ce28e07cc46b09f31f4a5b801c, type: 2}
+  - {fileID: 21300000, guid: 69f3934c42c262c4f979a8b6c05555f4, type: 2}
